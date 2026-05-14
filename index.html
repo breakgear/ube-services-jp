@@ -1,0 +1,2620 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UBE Services Deck 2025 — シンガポール体験プログラム カタログ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy-deep: #0A1F3D;
+    --navy: #133862;
+    --navy-mid: #1E4E85;
+    --blue: #4FA9D8;
+    --blue-light: #E8F4FB;
+    --blue-soft: #F2F8FC;
+    --cream: #FAFAF7;
+    --text: #1F2937;
+    --text-mid: #4B5563;
+    --text-muted: #6B7280;
+    --line: #E5E7EB;
+    --accent: #FFB547;
+    --tag-bg: #F3F4F6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body {
+    font-family: 'Noto Sans JP', sans-serif;
+    color: var(--text);
+    background: var(--cream);
+    line-height: 1.75;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+  }
+  .num { font-family: 'Outfit', sans-serif; font-feature-settings: 'tnum'; }
+
+  /* ===== Navigation ===== */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--line);
+    padding: 14px 32px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--navy); font-size: 16px; }
+  .logo-mark {
+    width: 36px; height: 36px; border-radius: 10px;
+    background: var(--navy); color: white;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 14px;
+    font-family: 'Outfit', sans-serif;
+    letter-spacing: 0.05em;
+  }
+  nav .menu { display: flex; gap: 24px; font-size: 13px; }
+  nav .menu a { color: var(--text-mid); text-decoration: none; transition: color 0.2s; font-weight: 500; }
+  nav .menu a:hover { color: var(--blue); }
+  @media (max-width: 768px) { nav .menu { display: none; } }
+
+  /* ===== Sections ===== */
+  section {
+    padding: 100px 32px;
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+  @media (max-width: 768px) { section { padding: 64px 20px; } }
+
+  .eyebrow {
+    font-size: 12px; font-weight: 600;
+    color: var(--blue);
+    letter-spacing: 0.25em; text-transform: uppercase;
+    margin-bottom: 16px;
+    display: inline-block;
+  }
+  h2 {
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 900;
+    color: var(--navy-deep);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+  }
+  h2 .title-en {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.55em;
+    color: var(--blue);
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+  .lead {
+    font-size: 18px; color: var(--text-mid);
+    max-width: 720px; line-height: 1.85;
+  }
+  .divider {
+    width: 48px; height: 4px; background: var(--blue);
+    margin: 24px 0 28px; border-radius: 2px;
+  }
+
+  /* ===== Hero ===== */
+  .hero {
+    min-height: 95vh;
+    background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-mid) 100%);
+    color: white;
+    display: flex; align-items: center;
+    padding: 120px 32px 80px;
+    position: relative;
+    overflow: hidden;
+    max-width: none;
+  }
+  .hero::before {
+    content: ''; position: absolute;
+    top: -150px; right: -150px;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(79,169,216,0.25), transparent 70%);
+  }
+  .hero::after {
+    content: ''; position: absolute;
+    bottom: -200px; left: -100px;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,181,71,0.15), transparent 70%);
+  }
+  .hero-content {
+    max-width: 1280px; margin: 0 auto; width: 100%;
+    position: relative; z-index: 1;
+  }
+  .hero-eyebrow {
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px; letter-spacing: 0.3em; text-transform: uppercase;
+    color: var(--blue); font-weight: 600;
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-size: clamp(40px, 6.5vw, 72px);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    max-width: 900px;
+  }
+  .hero h1 .hl { color: var(--blue); }
+  .hero .tagline {
+    font-size: clamp(17px, 2vw, 22px);
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 48px;
+    max-width: 700px;
+    line-height: 1.7;
+  }
+  .hero-stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    margin-top: 24px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    max-width: 800px;
+  }
+  @media (max-width: 700px) {
+    .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  }
+  .stat-num {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 900;
+    color: var(--blue);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .stat-label {
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 0.05em;
+  }
+
+  /* ===== Intro ===== */
+  .intro {
+    background: white;
+  }
+  .intro-grid {
+    display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px; align-items: center;
+  }
+  @media (max-width: 900px) { .intro-grid { grid-template-columns: 1fr; gap: 32px; } }
+  .intro-cards {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+  }
+  .mini-card {
+    background: var(--blue-soft);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+  }
+  .mini-card .ico { font-size: 28px; margin-bottom: 8px; }
+  .mini-card .num { font-size: 28px; font-weight: 800; color: var(--navy); }
+  .mini-card .lbl { font-size: 12px; color: var(--text-mid); margin-top: 4px; }
+
+  /* ===== Section Head ===== */
+  .section-head {
+    margin-bottom: 48px;
+    max-width: 920px;
+  }
+  .section-count {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-top: 8px;
+  }
+  .section-count .num { font-size: 18px; font-weight: 700; color: var(--navy); }
+
+  /* ===== Program Card ===== */
+  .program-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  @media (max-width: 900px) { .program-grid { grid-template-columns: 1fr; } }
+
+  .program-card {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 28px;
+    display: flex;
+    gap: 20px;
+    transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+  }
+  .program-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(15,42,77,0.06);
+    border-color: var(--blue);
+  }
+  .program-icon {
+    flex-shrink: 0;
+    width: 56px; height: 56px;
+    border-radius: 14px;
+    background: var(--blue-light);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px;
+  }
+  .program-body { flex: 1; min-width: 0; }
+  .program-name {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--navy-deep);
+    line-height: 1.4;
+    margin-bottom: 4px;
+  }
+  .program-name-en {
+    font-family: 'Outfit', sans-serif;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+    font-weight: 500;
+  }
+  .program-tags {
+    display: flex; flex-wrap: wrap; gap: 6px;
+    margin-bottom: 16px;
+  }
+  .tag {
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: var(--tag-bg);
+    color: var(--text-mid);
+    font-weight: 500;
+    line-height: 1.5;
+  }
+  .tag-type { background: #FEF3E2; color: #B45309; }
+  .tag-sector { background: var(--blue-light); color: var(--navy); }
+  .tag-tech { background: #F0F4FF; color: #4338CA; }
+  .tag-duration { background: #ECFDF5; color: #047857; }
+  .program-about {
+    font-size: 14px;
+    color: var(--text-mid);
+    line-height: 1.85;
+    margin-bottom: 18px;
+  }
+  .program-kpi-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--blue);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .program-kpis {
+    list-style: none;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .program-kpis li {
+    font-size: 13px;
+    line-height: 1.75;
+    padding-left: 18px;
+    position: relative;
+    color: var(--text-mid);
+  }
+  .program-kpis li::before {
+    content: '✓';
+    position: absolute; left: 0; top: 0;
+    color: var(--blue); font-weight: 700;
+  }
+  .program-kpis strong {
+    color: var(--navy);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  /* ===== Footer ===== */
+  footer {
+    background: var(--navy-deep);
+    color: white;
+    padding: 80px 32px 40px;
+    margin-top: 60px;
+  }
+  .footer-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+  .footer-eyebrow {
+    font-family: 'Outfit', sans-serif;
+    font-size: 13px; letter-spacing: 0.3em; text-transform: uppercase;
+    color: var(--blue); margin-bottom: 20px;
+  }
+  footer h3 {
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 900;
+    color: white;
+    margin-bottom: 32px;
+    line-height: 1.2;
+  }
+  .contact-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+    margin-bottom: 60px;
+  }
+  @media (max-width: 700px) { .contact-grid { grid-template-columns: 1fr; } }
+  .contact-item {
+    color: rgba(255,255,255,0.7);
+  }
+  .contact-item .label {
+    font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--blue); margin-bottom: 8px;
+  }
+  .contact-item .value {
+    font-size: 17px; color: white; font-weight: 500;
+  }
+  .copyright {
+    border-top: 1px solid rgba(255,255,255,0.12);
+    padding-top: 24px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <div class="logo-mark">UBE</div>
+    Services Deck 2025
+  </div>
+  <div class="menu">
+    <a href="#company-visits">企業訪問</a>
+    <a href="#workshops">ワークショップ</a>
+    <a href="#tours">ガイドツアー</a>
+    <a href="#contact">お問い合わせ</a>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-eyebrow">Plug &amp; Play Programmes · 2025</div>
+    <h1>シンガポールの<br><span class="hl">体験プログラム</span>カタログ</h1>
+    <p class="tagline">企業訪問・ハンズオンワークショップ・ガイド付きツアー。<br>
+      シンガポールの最先端ビジネスとカルチャーに<br class="hide-sm">直接触れる<span class="num">76</span>の体験プログラム。</p>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">48</div>
+        <div class="stat-label">企業訪問</div>
+      </div>
+      <div>
+        <div class="stat-num">12</div>
+        <div class="stat-label">ワークショップ</div>
+      </div>
+      <div>
+        <div class="stat-num">16</div>
+        <div class="stat-label">ガイドツアー</div>
+      </div>
+      <div>
+        <div class="stat-num">76</div>
+        <div class="stat-label">合計プログラム</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== INTRO ========== -->
+<section class="intro">
+  <div class="intro-grid">
+    <div>
+      <span class="eyebrow">About the Catalogue</span>
+      <h2>シンガポールを<br>「教科書」にする体験</h2>
+      <div class="divider"></div>
+      <p class="lead">
+        UBE Services Deckは、シンガポール現地の企業・施設・コミュニティで実施できる、
+        テーラーメイド型の学習プログラム集です。<br><br>
+        中小企業から多国籍企業のR&Dセンター、社会的企業、教育機関、文化施設まで、
+        参加者の関心領域に合わせて自由に組み合わせ可能。
+        企業研修・教育旅行・視察ミッション・CSR活動など、目的別にカスタマイズできます。
+      </p>
+    </div>
+    <div class="intro-cards">
+      <div class="mini-card">
+        <div class="ico">🏢</div>
+        <div class="num">48</div>
+        <div class="lbl">企業・施設訪問</div>
+      </div>
+      <div class="mini-card">
+        <div class="ico">🛠</div>
+        <div class="num">12</div>
+        <div class="lbl">ハンズオン体験</div>
+      </div>
+      <div class="mini-card">
+        <div class="ico">🚶</div>
+        <div class="num">16</div>
+        <div class="lbl">ガイド付きツアー</div>
+      </div>
+      <div class="mini-card">
+        <div class="ico">🌐</div>
+        <div class="num">EN/<br>日本語</div>
+        <div class="lbl">対応言語</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== COMPANY VISITS ========== -->
+  <section id="company-visits" class="programs-section">
+    <div class="section-head">
+      <span class="eyebrow">COMPANY VISITS</span>
+      <h2>企業訪問<br><span class="title-en">Company Visits</span></h2>
+      <div class="divider"></div>
+      <p class="section-count"><span class="num">48</span>件のプログラム</p>
+    </div>
+    <div class="program-grid">
+      <article class="program-card" id="p3">
+        <div class="program-icon">🌱</div>
+        <div class="program-body">
+          <h3 class="program-name">Atlas Aquaculture（持続可能な水産養殖）</h3>
+          <p class="program-name-en">Atlas Aquaculture</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">農業</span>
+        <span class="tag tag-tech">AgriTech、養殖テクノロジー</span>
+        <span class="tag tag-duration">所要時間 1.5時間</span>
+          </div>
+          <p class="program-about">Atlas Aquacultureを訪問し、サステナブルな水産養殖の未来を体験するプログラム。革新的かつ環境配慮型の養殖手法を紹介する導入セッションに続き、養殖場のガイド付きツアーで稚魚生産・水質管理・養殖テクノロジーなど関心領域を選んで深掘りできます。最後の質疑応答では専門家に直接質問でき、希望に応じて魚の捌き方マスタークラスや、副産物・廃棄物を肥料に変える「廃棄物リカバリー」工程の見学などのアドオンも可能です。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>サステナブルな養殖手法の理解</strong>
+          <span>水産養殖業界に用いられる革新的かつ環境配慮型の手法を学び、Atlas Aquacultureが業界全体のサステナビリティをどう推進しているかを探究します。</span>
+        </li>
+        <li>
+          <strong>養殖テクノロジーの探究</strong>
+          <span>水質管理・繁殖・廃棄物リカバリーに用いられる先進テクノロジーを学び、現代の養殖実務の知識を深めます。</span>
+        </li>
+        <li>
+          <strong>サステナブル・イノベーションの示唆</strong>
+          <span>水産業における持続可能性と環境スチュワードシップへの新しいアプローチを発見し、業界にポジティブなインパクトをもたらす解決策を考えます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p4">
+        <div class="program-icon">🌱</div>
+        <div class="program-body">
+          <h3 class="program-name">Kok Fah Technology Farm（都市型AgriTech農場）</h3>
+          <p class="program-name-en">Kok Fah Technology Farm</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">農業</span>
+        <span class="tag tag-tech">AgriTech</span>
+        <span class="tag tag-duration">所要時間 1.5 時間</span>
+          </div>
+          <p class="program-about">シンガポールのKok Fah Technology Farmで、サステナブル農業の未来を体験します。水耕栽培・垂直農法とテクノロジーを融合し、土地と水の使用を最適化しつつ農薬を最小化。自動化システムが温度・養分などをモニタリング・調整し、リソース効率を高めています。総合的病害虫管理と省エネLED照明で環境負荷をさらに低減。IoTセンサーと自動化により、リアルタイム監視とデータドリブンな意思決定で、レジリエントな都市農業のモデルを示しています。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>サステナブルAgriTech実務の理解</strong>
+          <span>土地と水の使用を最適化する水耕栽培・垂直農法など、テクノロジーを持続可能農法に統合する手法を学びます。</span>
+        </li>
+        <li>
+          <strong>リソース効率化イノベーションの探究</strong>
+          <span>自動化システムとIoTセンサーがリソース効率を高め、環境要因のリアルタイム監視で農業成果を改善する仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>サステナブル都市農業の示唆</strong>
+          <span>Kok Fahの研究連携や研修プログラムを通じて、AgriTechの発展とレジリエントな都市農業の重要性を発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p5">
+        <div class="program-icon">🌱</div>
+        <div class="program-body">
+          <h3 class="program-name">VertiVegies（垂直農法スタートアップ）</h3>
+          <p class="program-name-en">VertiVegies</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">農業</span>
+        <span class="tag tag-tech">自動化</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">VertiVegiesは、垂直農法（CEA：環境制御型農業）で都市型農業の未来を切り開くシンガポールのスタートアップ。最先端の水耕栽培システムを駆使し、農薬不要の野菜を従来の農法より遥かに少ない土地・水で栽培します。垂直農場の内部、ハイドロポニクス・特殊照明・環境制御技術を見学。土地不足と高い食料需要を抱えるシンガポールのサステナビリティ施策において、同社が果たす役割と都市農業の今後を学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>垂直農法テクノロジーの理解</strong>
+          <span>都市環境で効率的に新鮮な野菜を栽培するVertiVegiesの先進的な水耕栽培システムと環境制御技術を学びます。</span>
+        </li>
+        <li>
+          <strong>農業におけるサステナビリティの探究</strong>
+          <span>垂直農法が土地・水使用を最小化しつつ農薬不使用の野菜を年間通じて生産し、持続可能な農業に貢献する仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>食料安全保障ソリューションの示唆</strong>
+          <span>VertiVegiesが都市部の食料供給課題にどう取り組み、サステナビリティと食料自給を推進しているかを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p6">
+        <div class="program-icon">🏛</div>
+        <div class="program-body">
+          <h3 class="program-name">The Gear @ Kajima Lab（鹿島建設R&amp;D拠点）</h3>
+          <p class="program-name-en">The Gear @ Kajima Lab for Global</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">建築</span>
+        <span class="tag tag-tech">建設イノベーション</span>
+        <span class="tag tag-duration">所要時間 1.5 時間</span>
+          </div>
+          <p class="program-about">鹿島建設のイノベーションハブ「The GEAR」を訪問。建設・不動産業界の最先端テクノロジーを体感するセッションです。鹿島とThe GEARの紹介に続き、ロボティクス・AI・スマートテクノロジーを統合した、より効率的でサステナブルな建設プロセスを学びます。施設内のガイド付きツアーでは、自動化建設システムから先進素材まで実機展示を見学。最後の質疑応答では専門家と業界の未来について議論できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>建設イノベーションの理解</strong>
+          <span>自動化・ロボティクス・AI統合など、業界の未来とプロジェクト効率を高める建設テクノロジーの最新動向を学びます。</span>
+        </li>
+        <li>
+          <strong>サステナブルな実務の探究</strong>
+          <span>建設プロセスに持続可能な手法や素材を取り入れる先進企業の取り組みと、より健全な建築環境への貢献を学びます。</span>
+        </li>
+        <li>
+          <strong>インタラクティブな学びの示唆</strong>
+          <span>専門家とのインタラクティブなQ&amp;Aセッションを通じて、業界を変える革新的建設実務と先進技術への理解を深めます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p7">
+        <div class="program-icon">🎬</div>
+        <div class="program-body">
+          <h3 class="program-name">Hiverlab（XR・没入型テクノロジー）</h3>
+          <p class="program-name-en">Hiverlab</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">デジタルメディア</span>
+        <span class="tag tag-tech">VR/AR/MR</span>
+        <span class="tag tag-duration">所要時間 1.5 時間</span>
+          </div>
+          <p class="program-about">HiverlabはVR・AR・MRなどエクステンデッド・リアリティ（XR）技術のリーディングプロバイダー。最先端のビジュアル・ストーリーテリング、トレーニング・シミュレーション、インタラクティブ体験を通じて、教育・医療・企業研修などの業界のデジタル変革を支援しています。XRが学習・開発をどう高め、リモートコラボレーションを強化するかを実例で学び、複雑なデータやプロセスを可視化する革新的な方法に触れられます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>没入型テクノロジーの理解</strong>
+          <span>HiverlabがVR・AR・MRを活用し、教育・トレーニング・マーケティング向けの革新的ソリューションを開発する仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>学習・開発変革の探究</strong>
+          <span>XR技術が研修体験を高め、知識定着とスキル応用を強化、リモートコラボレーションを向上させる仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>XRイノベーションの示唆</strong>
+          <span>没入型ストーリーテリングからインタラクティブなデータ可視化まで、業界を越えるXR活用例を発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p8">
+        <div class="program-icon">🛒</div>
+        <div class="program-body">
+          <h3 class="program-name">Carousell（東南アジア最大級のC2Cマーケット）</h3>
+          <p class="program-name-en">Carousell</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">Eコマース</span>
+        <span class="tag tag-tech">AI</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Carousellは東南アジア発の人気C2Cマーケットプレイスで、不要品の売買を簡単にし、何百万人もの利用者を抱えるモバイル中心アプリ。「中古を選択肢の第一候補に」というミッションのもと、信頼できるモバイル・ファーストの売買体験を提供しています。スタートアップから業界リーダーへ成長した道のり、サーキュラーエコノミーへの貢献、AIとデータ分析でユーザー体験と検索機能を強化し、買い手と売り手の信頼を育む仕組みを学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>マーケットプレイス・イノベーションの理解</strong>
+          <span>CarousellがAIとデータ分析を活用してユーザー体験を改善し、マーケット運営を効率化する仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>サーキュラーエコノミーの探究</strong>
+          <span>中古品の売買を促進することで廃棄物を減らし、製品ライフサイクルを延ばすCarousellのサステナビリティ貢献を学びます。</span>
+        </li>
+        <li>
+          <strong>Eコマースにおける信頼の示唆</strong>
+          <span>モバイル・ファースト・プラットフォームで多様な市場に拡大しつつ、ユーザーの信頼を築くCarousellの戦略を発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p9">
+        <div class="program-icon">🎓</div>
+        <div class="program-body">
+          <h3 class="program-name">Catapult by CapitaLand（リーダーシップ開発センター）</h3>
+          <p class="program-name-en">Catapult</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">教育</span>
+        <span class="tag tag-tech">デジタルトランスフォーメーション</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">CapitaLandが運営する「Catapult」は、シンガポール初の体験学習型リーダーシップ開発センター。XRスタジオ、没入型ラーニングルーム、バーチャル協業ツールなど先進設備を備えた柔軟な空間で、参加者は革新的なリーダーシップとビジネススキルを養います。シンガポールのビジネス街中心部に位置し、リーダーシップ戦略の最新フレームワーク、グローバルチームとのコラボレーション、批判的思考や問題解決などの未来型スキル開発に焦点を当てたプログラムを提供。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>革新的なリーダーシップ開発の理解</strong>
+          <span>イノベーションを促進するリーダーシップ戦略・フレームワークを学び、持続的成長と変化対応力を高める手法を身につけます。</span>
+        </li>
+        <li>
+          <strong>コラボレーションとコミュニケーションの強化</strong>
+          <span>最先端ツールとインタラクティブな空間を活用し、多様なグローバルチームとの協業・バーチャル交流を最適化する方法を学びます。</span>
+        </li>
+        <li>
+          <strong>未来型スキルの示唆</strong>
+          <span>批判的思考・適応力・問題解決といった、複雑な課題と未来の機会に対応するためのエッセンシャルスキルを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p10">
+        <div class="program-icon">💼</div>
+        <div class="program-body">
+          <h3 class="program-name">Autodesk（設計・製造ソフトウェア大手）</h3>
+          <p class="program-name-en">Autodesk</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">法人ソリューション</span>
+        <span class="tag tag-tech">3Dプリンティング、クラウド、AI</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Autodeskは建築・エンジニアリング・建設・製造・メディア・エンタメ分野のグローバルソフトウェアリーダー。AutoCAD・Revit・Fusion 360などのツールで、プロフェッショナルが比類なき精度と効率でデザインを創造・可視化・シミュレーションできるようサポートしています。シンガポール拠点では、3Dモデリング・シミュレーション・設計自動化、AI・機械学習・クラウドコンピューティングといった変革的テクノロジーがどう業界のワークフローを最適化し、生産性を高めているかを学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>デザイン・イノベーションの理解</strong>
+          <span>設計・エンジニアリング・建設で業界の生産性と協業を高めるAutodeskのパワフルなソフトウェアと革新的アプローチを学びます。</span>
+        </li>
+        <li>
+          <strong>デジタル変革の探究</strong>
+          <span>コンセプトから完成までのワークフローを効率化するAutodeskのデジタル・ワークフローと、建築・製造など各業界への影響を学びます。</span>
+        </li>
+        <li>
+          <strong>サステナブルな実務の示唆</strong>
+          <span>グリーン建築・スマートシティソリューションなど、Autodeskが推進するサステナビリティへの取り組みを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p11">
+        <div class="program-icon">💼</div>
+        <div class="program-body">
+          <h3 class="program-name">Peak3（ビジネス・イノベーション）</h3>
+          <p class="program-name-en">Peak3</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">法人ソリューション</span>
+        <span class="tag tag-tech">デジタルトランスフォーメーション</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Peak3は、組織が新しいテクノロジーの導入と革新的な戦略の実装によって競争力を高めることを支援する企業。組織の中にイノベーション文化をどう育てるか、変化の速い市場で繁栄するためのアプローチを、対話的なディスカッションとケーススタディを通じて学べます。ビジネス・イノベーションの基本原則と、組織で実装する際の課題・機会への理解を深めるセッションです。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>ビジネス・イノベーションの理解</strong>
+          <span>ビジネス・イノベーションの原則と、それを業界横断で組織成長や競争優位に活かすための適用方法を学びます。</span>
+        </li>
+        <li>
+          <strong>デジタル変革戦略の探究</strong>
+          <span>新しいテクノロジーやプロセスを取り入れて生産性を高める、効果的なデジタル変革の実装戦略を学びます。</span>
+        </li>
+        <li>
+          <strong>イノベーション機会の示唆</strong>
+          <span>組織内のイノベーション機会を特定・活用する方法を発見し、継続的改善の文化を育むための実践ツールを身につけます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p12">
+        <div class="program-icon">🌳</div>
+        <div class="program-body">
+          <h3 class="program-name">Abraclean（環境配慮型クリーニング）</h3>
+          <p class="program-name-en">Abraclean</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">環境サービス</span>
+        <span class="tag tag-tech">その他</span>
+        <span class="tag tag-duration">所要時間 1.5 時間</span>
+          </div>
+          <p class="program-about">Abracleanは環境配慮型クリーニング・衛生ソリューションのリーダー。地元シンガポール発の事業から、東南アジア全域で信頼されるパートナーへと成長した道のりを学べます。革新的なクリーニング製品と専門サービスで、安全・サステナブルな空間づくりに貢献。先進的なクリーニング技術と廃棄物管理など、環境責任を優先するエコフレンドリーな手法を見学し、ホスピタリティから医療まで多様な業界のニーズにどう応えるかを理解できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>Abracleanのクリーニング基準の理解</strong>
+          <span>環境衛生のリーダーとしての歩みと、東南アジアで安全・サステナブルな空間を実現する革新的クリーニングソリューションを学びます。</span>
+        </li>
+        <li>
+          <strong>エコフレンドリーな実務の探究</strong>
+          <span>環境責任と効率性を優先する先進的なクリーニング技術と廃棄物管理を通じた、Abracleanのサステナビリティへの取り組みを学びます。</span>
+        </li>
+        <li>
+          <strong>清潔空間の未来の示唆</strong>
+          <span>Abracleanの効率的かつ環境配慮型ソリューションが、より清潔で健康的なサステナブルな衛生の未来をどう形作るかを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p13">
+        <div class="program-icon">💳</div>
+        <div class="program-body">
+          <h3 class="program-name">Aspire（中小企業向けFinTech）</h3>
+          <p class="program-name-en">Aspire</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">金融サービス</span>
+        <span class="tag tag-tech">FinTech、AI、機械学習、自動化</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Aspireは中小企業（SME）向けに金融サービスを革新する、急成長中のフィンテック・スタートアップ。法人口座、コーポレートカード、経費管理などのデジタル金融ツールを統合し、金融オペレーションを効率化します。AI・機械学習・自動化を活用したユーザー・フレンドリーな金融サービス、SME特化のソリューション、競争激しいフィンテック市場での同社の成長戦略とその役割を学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>中小企業向けFinTechの理解</strong>
+          <span>Aspireのデジタル・プラットフォームが、中小企業向けに金融オペレーションをどう効率化し、ニーズに合ったソリューションを提供しているかを学びます。</span>
+        </li>
+        <li>
+          <strong>AIと自動化の探究</strong>
+          <span>Aspireが AI・機械学習・自動化を活用して金融ワークフローを最適化し、生産性と利便性を高めるシームレスな銀行体験を生む仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>ビジネス成長の示唆</strong>
+          <span>AspireがSMEに自信を持って財務管理と拡大を実現させ、フィンテックでイノベーションを起こしているインパクトを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p14">
+        <div class="program-icon">💳</div>
+        <div class="program-body">
+          <h3 class="program-name">DBS Asia X（DAX：DBS銀行イノベーションハブ）</h3>
+          <p class="program-name-en">DBS Asia X</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">金融サービス</span>
+        <span class="tag tag-tech">デジタルトランスフォーメーション、AI、ブロックチェーン</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">DBS銀行のイノベーションアーム「DBS Asia X（DAX）」を訪問。東南アジア最大の銀行が、いかにイノベーションとデジタル変革を促進しているかを見学できます。DAXは協業・実験・顧客中心ソリューションの開発を促す空間として設計され、起業家・スタートアップ・銀行内部チームが画期的なフィンテックを共創するハブとして機能。AI・ブロックチェーン・機械学習などの先端技術を統合し、銀行業務と顧客体験を高めるアプローチを学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>銀行業のイノベーションの理解</strong>
+          <span>DBSがイノベーティブな手法でいかに業務を効率化し、変化する顧客ニーズに応える顧客中心のソリューションを提供しているかを学びます。</span>
+        </li>
+        <li>
+          <strong>デジタル変革の探究</strong>
+          <span>DAXがAI・ブロックチェーン・機械学習といった先端技術を銀行業務にどう取り込み、業界全体のモダナイゼーションと業務効率を推進しているかを学びます。</span>
+        </li>
+        <li>
+          <strong>協働による成長の示唆</strong>
+          <span>DAXがスタートアップや社内チームと戦略的パートナーシップを築き、金融サービスのデジタル変革を加速させる仕組みを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p15">
+        <div class="program-icon">💳</div>
+        <div class="program-body">
+          <h3 class="program-name">Mastercard Experience Centre</h3>
+          <p class="program-name-en">Mastercard Experience Centre</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">金融サービス</span>
+        <span class="tag tag-tech">FinTech、ブロックチェーン、デジタルトランスフォーメーション、サイバーセキュリティ</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">シンガポールのビジネス街中心部に位置するMastercardのExperience Center。金融サービスのグローバルリーダーの運営を垣間見るセッションで、最先端の決済ソリューションと、安全で効率的な取引へのMastercardのコミットメントを体感できます。同社のデジタル決済の最新動向、サイバーセキュリティ対策、東南アジアの経済成長を促進するファイナンシャル・インクルージョン施策など、Mastercardの幅広い取り組みを学び、専門家と意見交換できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>決済イノベーションの理解</strong>
+          <span>Mastercardが導入するデジタル決済や安全な取引手法など、決済技術の最新進化を学びます。</span>
+        </li>
+        <li>
+          <strong>金融のサイバーセキュリティの探究</strong>
+          <span>Mastercardのサイバーセキュリティ強化戦略と、進化するデジタル環境における安全な取引の重要性を学びます。</span>
+        </li>
+        <li>
+          <strong>ファイナンシャル・インクルージョンの示唆</strong>
+          <span>Mastercardが東南アジアの多様なコミュニティ向けに金融包摂を推進し、経済成長とアクセシブルな金融サービスを実現する取り組みを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p16">
+        <div class="program-icon">💳</div>
+        <div class="program-body">
+          <h3 class="program-name">M-DAQ（多通貨決済フィンテック）</h3>
+          <p class="program-name-en">M-Daq</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">金融サービス</span>
+        <span class="tag tag-tech">自動化</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">M-DAQは多通貨プライシングソリューションのフィンテックリーダー。複数通貨でのプライシング・取引・決済をシームレスに実現します。創業者Richard Kohが立ち上げた特許技術「FX」プラットフォームは、リアルタイムの為替データを取引システムと統合し、効率的なクロスボーダー取引を可能にします。為替変動リスクの解決、グローバル金融機関との戦略的協業、EC・資本市場・物流など各業界でのソリューションを学べる訪問プログラムです。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>多通貨ソリューションの理解</strong>
+          <span>M-DAQが為替リスクを低減し、多通貨での取引を容易にすることで企業の金融柔軟性を高める革新的テクノロジーを学びます。</span>
+        </li>
+        <li>
+          <strong>フィンテック・イノベーションの探究</strong>
+          <span>リアルタイム為替統合を含むM-DAQの最先端フィンテック・ソリューションが、グローバルサプライチェーンと金融オペレーションを最適化する仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>戦略的協業の示唆</strong>
+          <span>M-DAQが金融機関との戦略的パートナーシップによりクロスボーダーECや資本市場を強化し、国際取引を促進する仕組みを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p17">
+        <div class="program-icon">💳</div>
+        <div class="program-body">
+          <h3 class="program-name">Quest Ventures（東南アジア最大級のVC）</h3>
+          <p class="program-name-en">Quest Ventures</p>
+          <div class="program-tags">
+        <span class="tag tag-type">ベンチャー投資家</span>
+        <span class="tag tag-sector">金融サービス</span>
+        <span class="tag tag-tech">デジタルトランスフォーメーション</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Quest Venturesはアジアのスタートアップ・エコシステム発展を支えるベンチャーキャピタル。テクノロジー駆動型スタートアップを戦略投資とメンタリングで支援し、資本だけでなく価値あるリソース・ネットワーク・専門知識を提供しています。長期的パートナーシップを重視する投資戦略、初期段階企業の見極め方、東南アジアの起業家エコシステム育成への取り組みを学べる、ベンチャー投資の最前線です。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>ベンチャーキャピタルの理解</strong>
+          <span>Quest Venturesが成長性・市場性を重視しながら、テクノロジー駆動のスタートアップをどう発掘・投資しているかを学びます。</span>
+        </li>
+        <li>
+          <strong>起業家支援の探究</strong>
+          <span>Quest Venturesがメンタリング・リソース・戦略助言を通じて、スタートアップの持続的成長をどう支えているかを学びます。</span>
+        </li>
+        <li>
+          <strong>スタートアップ・エコシステムの示唆</strong>
+          <span>アジアのVC市場の最新トレンド、新興企業が直面する機会と課題を含むエコシステムの動きを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p18">
+        <div class="program-icon">💳</div>
+        <div class="program-body">
+          <h3 class="program-name">StashAway（ロボアドバイザー大手）</h3>
+          <p class="program-name-en">Stashaway</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">金融サービス</span>
+        <span class="tag tag-tech">FinTech、データ分析</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">StashAwayは東南アジア有数のロボアドバイザー・プラットフォーム。データ駆動型の投資戦略で、パーソナライズされたポートフォリオ管理ソリューションを提供します。アルゴリズムが最適な資産配分を実現し、経済状況に応じてリスク調整済みのポートフォリオが進化。AI・機械学習で市場トレンドを予測しリスクを管理する仕組み、透明性・低手数料へのコミットメント、競争激しいフィンテック領域での差別化戦略を学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>AIを活用したウェルスマネジメントの理解</strong>
+          <span>StashAwayが先進的なAIと機械学習を活用して投資戦略を最適化し、ポートフォリオのパフォーマンスを高め、多様な市場環境でリスクを管理する仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>投資の民主化の探究</strong>
+          <span>StashAwayの直感的なプラットフォームが、誰もが手軽に投資にアクセスし、多様な背景の個人が資産形成できる仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>フィンテック変革の示唆</strong>
+          <span>StashAwayがテクノロジー・透明性・低手数料・確かな成果を軸に、伝統的なウェルスマネジメントをどう変革しているかを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p19">
+        <div class="program-icon">💳</div>
+        <div class="program-body">
+          <h3 class="program-name">StraitsX（ブロックチェーン決済プラットフォーム）</h3>
+          <p class="program-name-en">StraitsX</p>
+          <div class="program-tags">
+        <span class="tag tag-type">スタートアップ</span>
+        <span class="tag tag-sector">金融サービス</span>
+        <span class="tag tag-tech">FinTech、ブロックチェーン</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">StraitsXは、ブロックチェーン技術を金融サービスに統合した先進フィンテック企業。デジタル決済インフラとステーブルコイン（XSGD・XUSD等）の提供で、暗号資産とブロックチェーンを活用したシームレスなクロスボーダー取引と金融包摂を実現します。従来の決済システムが抱える課題に対し、より速く・安全で・コスト効率の高い代替手段を提示。デジタル金融の進化と決済の未来を見学できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>デジタル決済の理解</strong>
+          <span>StraitsXがブロックチェーン技術を活用して安全・効率的なデジタル決済ソリューションを提供し、各プラットフォームの取引プロセスを強化する仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>ステーブルコインの探究</strong>
+          <span>クロスボーダー取引・価格安定・銀行口座を持たない人々への金融包摂を支援するステーブルコインの重要な役割を学びます。</span>
+        </li>
+        <li>
+          <strong>フィンテック領域の示唆</strong>
+          <span>デジタル金融の機会と課題を発見し、技術進化と規制シフトがイノベーションを牽引し決済システムの未来を形作る仕組みを考察します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p20">
+        <div class="program-icon">🍽</div>
+        <div class="program-body">
+          <h3 class="program-name">Brass Lion Distillery（クラフトジン蒸留所）</h3>
+          <p class="program-name-en">Brass Lion Distillery</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">飲食・食品</span>
+        <span class="tag tag-tech">FoodTech</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Brass Lion Distilleryでのエクスクルーシブツアーで、ジン蒸留の世界に没入できます。ウェルカム・カクテルと軽食でスタートし、ジンの歴史とBrass Lion創業のストーリーを学習。シンガポール・ドライ・ジンを定義する独自ボタニカルを探究し、繊細な蒸留プロセスを理解します。施設内では伝統技法と革新的手法でクオリティ・スピリッツがどう作られるかを実見し、シグネチャージンのテイスティング・フライトでフレーバーとアロマを堪能できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>クラフトジン製造の理解</strong>
+          <span>ボタニカルの調達から最終製品の完成まで、Brass Lion Distilleryの蒸留プロセスとユニークな製法を学びます。</span>
+        </li>
+        <li>
+          <strong>ローカル素材の探究</strong>
+          <span>シンガポールのボタニカルを統合して独自のフレーバーを生み出し、世界のスピリッツ市場で差別化を図る手法を学びます。</span>
+        </li>
+        <li>
+          <strong>ブランド・ポジショニングの示唆</strong>
+          <span>Brass Lionが伝統とイノベーションを融合させ、国際的なクラフト酒類業界で競争力を維持しつつ多様な消費者に訴求する手法を発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p21">
+        <div class="program-icon">🍽</div>
+        <div class="program-body">
+          <h3 class="program-name">Dignity Kitchen（社会起業フードコート）</h3>
+          <p class="program-name-en">Dignity Kitchen</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">飲食・食品</span>
+        <span class="tag tag-tech">その他</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Project Dignityによる社会起業「Dignity Kitchen」は、料理の世界における社会起業と包摂の力を示すプログラム。障がい者や社会的弱者に料理スキルを伝授し、食品サービス業界での雇用機会を提供しています。Dignity Kitchenのミッションとインパクト、意義ある雇用を通じた自立支援の実例を学べます。研修生が自身の料理スキルとストーリーを共有するインタラクティブな調理デモを通じ、包摂の重要性と社会起業の役割を体感できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>ソーシャル・アントレプレナーシップの理解</strong>
+          <span>Dignity Kitchenが包摂的なビジネス手法と研修プログラムを通じてどう社会的インパクトを生んでいるか、社会起業の原則を学びます。</span>
+        </li>
+        <li>
+          <strong>料理スキル開発の探究</strong>
+          <span>障がいを持つ人々への調理技能の指導内容を学び、食品業界での雇用機会拡大におけるスキル開発の重要性を理解します。</span>
+        </li>
+        <li>
+          <strong>コミュニティ・エンパワーメントへの参加</strong>
+          <span>包摂と自立支援の概念を体感し、意義ある雇用が社会的弱者の生活を変え、より公平なコミュニティを育てる仕組みを理解します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p22">
+        <div class="program-icon">🍽</div>
+        <div class="program-body">
+          <h3 class="program-name">DoDo Seafood Treats（水産加工メーカー）</h3>
+          <p class="program-name-en">DoDo Seafood Treats</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">飲食・食品</span>
+        <span class="tag tag-tech">その他</span>
+        <span class="tag tag-duration">所要時間 2 時間</span>
+          </div>
+          <p class="program-about">Dodo Seafood Treatsは1976年に家族経営でスタートし、シンガポールで最も愛されるフィッシュボール・ブランドに成長。60種類以上のシーフード製品を世界中に流通する大手メーカーです。Thong Siek Global（TSG）が製造する同社は、シンガポール初のHACCP・Halal認証取得、EU輸出ライセンス保有のフィッシュボール・メーカー。AVAのゴールドアワードも受賞しています。製造プロセス、機械、施設の舞台裏ツアーで、シーフード加工に込められた緻密な品質管理を見学できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>水産加工の品質基準の理解</strong>
+          <span>HACCP・Halal・EU輸出など、Dodo Seafood Treats製品の品質と安全性を支える高い基準と認証を学びます。</span>
+        </li>
+        <li>
+          <strong>製造プロセスの探究</strong>
+          <span>製造プロセスと先進機械の活用、そしてテクノロジーが食品製造の効率と品質をどう高めているかを学びます。</span>
+        </li>
+        <li>
+          <strong>ブランドの歴史的示唆</strong>
+          <span>小さな家族経営から数十年でシーフード業界のリーダーへ成長したDodo Seafood Treatsの歴史を発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p23">
+        <div class="program-icon">🍽</div>
+        <div class="program-body">
+          <h3 class="program-name">F&amp;N Foods Singapore（飲料・乳製品大手）</h3>
+          <p class="program-name-en">F&amp;N Foods Singapore</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">飲食・食品</span>
+        <span class="tag tag-tech">FoodTech、自動化</span>
+        <span class="tag tag-duration">所要時間 2 時間</span>
+          </div>
+          <p class="program-about">F&amp;N Foodsは東南アジアを代表する飲料・乳製品メーカー。100年以上の歴史を持ち、多様な消費者ニーズに応える象徴的な飲料と乳製品で知られています。健康志向の高まりにも対応するイノベーションとサステナビリティへのコミットメントで業界をリード。100PLUS、F&amp;N Seasons、Magnoliaなどのブランドの製造プロセス、環境負荷を最小化するサステナブルな製造手法、健康志向の代替商品開発などのグローバル戦略を学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>食品・飲料製造の理解</strong>
+          <span>消費者の健康トレンドに対応しつつ高品質を維持するF&amp;Nの複雑な生産プロセスとそのコミットメントを学びます。</span>
+        </li>
+        <li>
+          <strong>F&amp;Bにおけるサステナビリティの探究</strong>
+          <span>廃棄物削減やエコフレンドリーな製造手法など、環境負荷の最小化に向けたF&amp;Nのサステナブルな取り組みを学びます。</span>
+        </li>
+        <li>
+          <strong>ヘルシー製品イノベーションの示唆</strong>
+          <span>健康志向の消費者の需要に応える、よりヘルシーでサステナブルな飲料・乳製品の開発に対するF&amp;Nのコミットメントを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p24">
+        <div class="program-icon">🍽</div>
+        <div class="program-body">
+          <h3 class="program-name">Nanyang Sauce（伝統醤油蔵）</h3>
+          <p class="program-name-en">Nanyang Sauce</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">飲食・食品</span>
+        <span class="tag tag-tech">FoodTech</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Nanyang Sauce Breweryの「Sauce Discovery Tour」は、フレーバーと伝統の本質に迫る感覚の旅。熟練の専門家のガイドで、Nanyang Sauceの料理レガシーを定義する歴史を辿り、職人技の醤油づくりの秘密を解き明かします。市販品と伝統的な手づくり醤油との微妙な違いを識別し、フレーバープロファイリングとソースペアリングの技を習得。本物の醤油に込められた職人技と品質への深い洞察を得られます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>醤油づくりの技の理解</strong>
+          <span>職人による醤油生産の伝統的手法、発酵技術、最高のフレーバーを生む高品質原材料の重要性を学びます。</span>
+        </li>
+        <li>
+          <strong>醤油の違いの探究</strong>
+          <span>市販品と手づくり醤油を識別し、それぞれを差別化するフレーバープロファイルと製造プロセスの知識を得ます。</span>
+        </li>
+        <li>
+          <strong>料理のクリエイティビティの示唆</strong>
+          <span>フレーバープロファイリングとソースペアリングのスキルを発見し、醤油を活かした料理の魅力を引き出す方法を身につけます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p25">
+        <div class="program-icon">🍽</div>
+        <div class="program-body">
+          <h3 class="program-name">Tanglin Gin（シンガポール初のクラフトジン蒸留所）</h3>
+          <p class="program-name-en">Tanglin Gin</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">飲食・食品</span>
+        <span class="tag tag-tech">自動化</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Tanglin Ginはシンガポール初のクラフトジン蒸留所。伝統とイノベーションが融合するスピリッツの世界を体感できます。創業者は本物のシンガポール・ジンを作りたいという情熱から、ネイティブ・ボタニカルを蒸留プロセスに統合。蘭、インドのアムチョール、ジンジャーフラワーなど、シンガポールの文化的メルティングポットを反映する素材を使用しています。蒸留プロセス、ボタニカルの調達、競争激しい世界市場でのニッチ確立を学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>クラフトジン製造の理解</strong>
+          <span>ボタニカルの調達から最終製品の完成まで、Tanglin Ginの蒸留プロセスとユニークさを生む革新的手法を学びます。</span>
+        </li>
+        <li>
+          <strong>ローカル素材の探究</strong>
+          <span>シンガポール産のボタニカルを統合して独自のフレーバーを生み、競争激しい世界のスピリッツ市場で差別化を図る手法を学びます。</span>
+        </li>
+        <li>
+          <strong>ブランド・ポジショニングの示唆</strong>
+          <span>Tanglin Ginが伝統とイノベーションを融合し、国際的なクラフトスピリッツ業界で競争力を維持しつつ多様な消費者に訴求する手法を発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p26">
+        <div class="program-icon">🍽</div>
+        <div class="program-body">
+          <h3 class="program-name">Yakult Singapore（ヤクルト現地法人）</h3>
+          <p class="program-name-en">Yakult Singapore</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">飲食・食品</span>
+        <span class="tag tag-tech">FoodTech</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Yakult Singaporeでは、プロバイオティクスと健康の世界を探究できます。Yakultは、Lactobacillus casei Shirota株を通じた腸の健康とウェルビーイング促進で、プロバイオティクス科学の最前線に立つグローバルブランド。同社の発酵プロセス、パッケージング、品質管理を含む製造プロセスの裏側を学び、Yakultがプロバイオティクスを通じて世界の健康をどう促進しているかを体感できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>プロバイオティクス製造の理解</strong>
+          <span>腸の健康を高める高品質プロバイオティクス飲料の安定生産を支える、Yakult独自の発酵プロセスを学びます。</span>
+        </li>
+        <li>
+          <strong>健康効果の探究</strong>
+          <span>Yakultの Lactobacillus casei Shirota株が消化器と免疫の健康をどう支え、日々の食生活に欠かせない存在となっているかを学びます。</span>
+        </li>
+        <li>
+          <strong>品質と安全性の示唆</strong>
+          <span>徹底したテスト・モニタリングなどYakultの厳格な品質管理が、製品の安全性・有効性・消費者信頼をどう維持しているかを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p27">
+        <div class="program-icon">🏛</div>
+        <div class="program-body">
+          <h3 class="program-name">Hatch（コンシューマーブランド向けソーシング・プラットフォーム）</h3>
+          <p class="program-name-en">Hatch</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">政府関連</span>
+        <span class="tag tag-tech">AI、データ分析</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Hatchは、コンシューマーブランドのための伝統的なソーシング・モデルを変革する先駆的企業。デジタル・プラットフォームを通じて、世界中の革新的サプライヤーとブランドを結びつけ、市場トレンドや進化する消費者ニーズに先取り対応できる多様な製品アクセスを提供します。アジャイル性・サステナビリティ・コラボレーションを重視するHatchの独自ソーシング手法、データドリブンな商品開発とサプライチェーン最適化、急速に変化する小売環境で競争力を高める手法を学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>革新的ソーシングの理解</strong>
+          <span>Hatchのソーシング・モデルが、ブランドの俊敏性・製品の多様性・市場変化への対応力をどう高め、競争力を維持できるよう支援しているかを学びます。</span>
+        </li>
+        <li>
+          <strong>サステナビリティの探究</strong>
+          <span>環境負荷を低減しブランド評価と消費者ロイヤルティを高める、サステナブルなソーシング実務を学びます。</span>
+        </li>
+        <li>
+          <strong>データインサイトの示唆</strong>
+          <span>データ分析がサプライチェーン最適化・商品イノベーション・組織効率の向上にどう貢献し、企業のサステナブルな成長を支えるかを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p28">
+        <div class="program-icon">🏥</div>
+        <div class="program-body">
+          <h3 class="program-name">co11ab Novena（コワーキングスペース）</h3>
+          <p class="program-name-en">co11ab Novena</p>
+          <div class="program-tags">
+        <span class="tag tag-type">インキュベーター／アクセラレーター</span>
+        <span class="tag tag-sector">ヘルスケア</span>
+        <span class="tag tag-tech">HealthTech、Biotech、MedTech</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">co11ab Novenaは、革新的なワークスペース・ソリューションを通じて生産性と創造性を高めるコワーキングスペース。各組織の独自の文化に合わせて、コラボレーション環境をカスタマイズして提供します。エルゴノミックなデザイン、フレキシブルな家具、スマートオフィス・ソリューションなど、エコ・コンシャスでフォワード・シンキングなワークスペース設計を見学。柔軟で持続可能な働き方を支える同社のアプローチを学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>co11abのワークスペース・イノベーションの理解</strong>
+          <span>組織独自の文化に合わせて生産性・創造性・従業員ウェルビーイングを高める、co11abのコラボレーション環境設計を学びます。</span>
+        </li>
+        <li>
+          <strong>サステナブル・デザイン実務の探究</strong>
+          <span>エルゴノミック設計・フレキシブル家具・スマートオフィスソリューションなど、エコ・コンシャスで変化に対応するワークスペースへのco11abのコミットメントを学びます。</span>
+        </li>
+        <li>
+          <strong>ワークスペースの未来の示唆</strong>
+          <span>co11abのサステナブルで革新的なデザインが、現代のワークスペースをどう形作り、新しいつながりと環境責任の在り方を提示しているかを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p29">
+        <div class="program-icon">👥</div>
+        <div class="program-body">
+          <h3 class="program-name">Glints（東南アジアの人材プラットフォーム）</h3>
+          <p class="program-name-en">Glints</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">人材</span>
+        <span class="tag tag-tech">AI、データ分析、EduTech</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Glintsは東南アジア最大級の人材採用・育成プラットフォーム。企業に適切な人材を結びつけると同時に、スキル開発とメンタリングでキャリア形成をサポートしています。データ分析とAIで求職者と適切な職務をマッチング、Glints Academyによるアップスキリングやキャリア開発支援、地域の人材ミスマッチ解消への取り組みを学べる、急速に変化する労働市場での未来の働き方を考察するセッションです。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>AIによるタレントマッチングの理解</strong>
+          <span>Glintsが AIとデータ分析を活用して求職者を適切な職務とマッチングし、人材ギャップに対応して採用効率を高める仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>アップスキリングとキャリア開発の探究</strong>
+          <span>Glints Academyなど、競争の激しい市場で雇用適性を高めるための需要あるスキル教育への、Glintsのコミットメントを学びます。</span>
+        </li>
+        <li>
+          <strong>働き方の未来の示唆</strong>
+          <span>人材アクセシビリティとキャリア向上を重視するGlintsのビジョンを発見し、変化する労働市場で長期的成功を支える方法を考察します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p30">
+        <div class="program-icon">📡</div>
+        <div class="program-body">
+          <h3 class="program-name">AWS - IMDA Joint Innovation Centre</h3>
+          <p class="program-name-en">AWS - IMDA Joint Innovation Centre</p>
+          <div class="program-tags">
+        <span class="tag tag-type">政府機関</span>
+        <span class="tag tag-sector">ICT・メディア</span>
+        <span class="tag tag-tech">AI、IoT</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">PIXEL by IMDAとAmazon Web Services（AWS）が協働運営する「Joint Innovation Center（JIC）」を訪問。スタートアップ・企業・政府機関がクラウドベースソリューションの開発を共創・加速するハブとして機能します。AWSのクラウド技術とPIXELのイノベーション・エコシステムを組み合わせ、デジタル提供のプロトタイプ・テスト・スケールを可能に。AI・機械学習・データ分析などのクラウドサービス、シンガポールのデジタル経済への影響を学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>クラウドテクノロジーの理解</strong>
+          <span>AI・データ分析を含むAWSクラウドサービスが、企業のイノベーションとデジタルソリューションの効率的スケーリングをどう可能にするかを学びます。</span>
+        </li>
+        <li>
+          <strong>プロトタイピングとスケーリングの探究</strong>
+          <span>JICがスタートアップと企業のクラウドアプリのプロトタイピング・テスト・スケーリングを支援し、創造性とイノベーションを生む協業環境を育てる仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>エコシステム協業の示唆</strong>
+          <span>JICが企業・スタートアップ・政府機関をつなぎ、デジタル変革を牽引しつつシンガポールのテックエコシステムと地域の技術成長を発展させる手法を発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p31">
+        <div class="program-icon">🎉</div>
+        <div class="program-body">
+          <h3 class="program-name">Zouk（グローバルなライフスタイル・ブランド）</h3>
+          <p class="program-name-en">Zouk</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">ライフスタイル・エンタメ</span>
+        <span class="tag tag-tech">デジタルトランスフォーメーション、デジタルメディア</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Zouk Groupはエンターテイメント・ダイニング・ホスピタリティで先駆的取り組みを展開するグローバル・ライフスタイル企業。シンガポールと国際的に強いプレゼンスを持つ象徴的ナイトライフブランドの運営の舞台裏を見学できます。革新的なナイトクラブ空間から多様なダイニング・コンセプトまで、ブランド進化と成長戦略、競争激しい市場での差別化を学習。Zoukチームから直接、新興トレンドへの適応と未来の成長戦略を聞ける貴重な機会です。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>ブランド・イノベーションの理解</strong>
+          <span>創造的コンセプト・新興技術・戦略でZouk Groupが現代の消費者ニーズに先取り対応し、エンタメ業界のリーダーであり続ける手法を学びます。</span>
+        </li>
+        <li>
+          <strong>顧客体験のエクセレンスの探究</strong>
+          <span>データドリブンなインサイトと革新的アプローチで、多様なオーディエンスを魅了するパーソナライズされた優れた体験をZoukがどう生み出しているかを学びます。</span>
+        </li>
+        <li>
+          <strong>業界適応の示唆</strong>
+          <span>デジタルツール・ソーシャルメディア・消費者嗜好の変化をビジネスモデルに統合し、競争力を維持するZoukの適応戦略を発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p32">
+        <div class="program-icon">⚙</div>
+        <div class="program-body">
+          <h3 class="program-name">Advanced Manufacturing Training Academy（AMTA）モデルファクトリー</h3>
+          <p class="program-name-en">Advanced Manufacturing Training</p>
+          <div class="program-tags">
+        <span class="tag tag-type">政府機関</span>
+        <span class="tag tag-sector">製造・エンジニアリング</span>
+        <span class="tag tag-tech">自動化、ロボティクス、IoT</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">AMTAのモデルファクトリーで、サイバー・フィジカル・プロダクション・システム（CPPS）の最前線を体験。研究者のガイドで、原材料不足・予測不良部品・機械停止などの生産不確実性を、CPPS技術で管理する仕組みを実演で学びます。AIドリブンの自律生産システムが稼働する様子を観察し、よりスマートでサステナブル、よりコネクテッドな製造プロセスの可能性を理解。製造業の業務効率・サステナビリティ・スケーラビリティの未来を見学できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>サイバー・フィジカル・プロダクション・システム（CPPS）の理解</strong>
+          <span>CPPSの基本を学び、生産の不確実性を管理することで製造の効率と信頼性をどう高めるかを理解します。</span>
+        </li>
+        <li>
+          <strong>AIドリブン製造技術の探究</strong>
+          <span>自律生産システムにおけるAIドリブン技術の役割を学び、よりスマートでサステナブルな製造プロセスへのイノベーションを探究します。</span>
+        </li>
+        <li>
+          <strong>製造課題への解決策の示唆</strong>
+          <span>原材料不足や機械停止など現代の製造業の主要課題を発見し、先進技術がどう効果的なソリューションを提供できるかを考察します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p33">
+        <div class="program-icon">⚙</div>
+        <div class="program-body">
+          <h3 class="program-name">Bühler Group Singapore（食品加工機械）</h3>
+          <p class="program-name-en">Bühler Group Singapore</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">製造・エンジニアリング</span>
+        <span class="tag tag-tech">自動化、FoodTech</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">シンガポールのProtein Innovation Centre（PIC）は、サステナブルな食料システムを発展させるために設けられた施設。世界人口が2050年に100億人に達する見通しの中、資源保全と食料安全保障の強化に植物性タンパク質の開発が不可欠です。PICは地域に豊富なタンパク質源を活用し、アジアの嗜好に合わせた革新的な植物性製品を開発。シンガポールが目指す「2030年までに食料の30%を国内生産」の野心的目標に寄与しています。Bühler GroupとGivaudanの協業設備（アジア初の代替肉パイロットプラント等）を見学できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>サステナブル食料システムの理解</strong>
+          <span>サステナブルな食料システムの構築と、世界的な食料安全保障課題への対応における植物性タンパク質の役割を学びます。</span>
+        </li>
+        <li>
+          <strong>革新的食品技術の探究</strong>
+          <span>Protein Innovation Centreで進む代替タンパク質開発のための最先端技術と協業の取り組み、食品イノベーションの最新動向を学びます。</span>
+        </li>
+        <li>
+          <strong>国内食料生産目標の示唆</strong>
+          <span>シンガポールの国内食料生産を増やす戦略と、PICが革新的な植物性ソリューションでこのビジョンに貢献する取り組みを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p34">
+        <div class="program-icon">⚙</div>
+        <div class="program-body">
+          <h3 class="program-name">Eureka Robotics（高精度ロボティクス）</h3>
+          <p class="program-name-en">Eureka Robotics</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">製造・エンジニアリング</span>
+        <span class="tag tag-tech">ロボティクス</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Eureka Roboticsは、NTUシンガポール・MIT・東京大学などのトップ研究機関の知見を融合した最先端の自動化・AIスタートアップ。フラッグシップ製品「Eureka Controller」は、ロボットアーム・カメラ・センサー・PLCを統合し、高精度・高アジリティ（HA-HA）のロボティクス・アプリケーションを実現します。航空宇宙・光学・半導体分野で、Pratt &amp; Whitney・Coherent・住友ベークライトなど大手企業に採用され、世界で1000万件以上のHA-HAオペレーションを駆動。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>先進ロボティック・システムの理解</strong>
+          <span>ロボットアーム・カメラ・センサー・PLCを統合する Eureka Controller など、高精度ソリューションのためのAIとロボティクスの最先端アプリケーションを学びます。</span>
+        </li>
+        <li>
+          <strong>HA-HA技術の探究</strong>
+          <span>航空宇宙・半導体分野での高精度・高アジリティ（HA-HA）技術の実用例を学び、業務効率をどう高めているかを理解します。</span>
+        </li>
+        <li>
+          <strong>包摂的なロボティクス・エンジニアリングの示唆</strong>
+          <span>Eureka Controllerの包摂的な設計思想を発見し、多様な分野のエンジニアが高度なロボティクスを効率的に開発・メンテナンスできる仕組みを学びます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p35">
+        <div class="program-icon">⚙</div>
+        <div class="program-body">
+          <h3 class="program-name">Freshening Industries（パーソナルケア・衛生用品メーカー）</h3>
+          <p class="program-name-en">Freshening Industries</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">製造・エンジニアリング</span>
+        <span class="tag tag-tech">衛生ソリューション、製品イノベーション、医療ケア技術</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Freshening Groupは、ウェットティッシュや消毒製品などの革新的なパーソナルケア・衛生ソリューションを手がけるメーカー。シンガポールのローカル・スタートアップから世界的に信頼されるブランドへ成長した道のり、R&amp;Dから製造までの自社プロセス、生分解性素材や最先端技術を駆使したサステナブルかつ高品質な衛生用品づくりを見学できます。サステナビリティとイノベーションが地元ブランドの世界的ウェルネスへの影響にどう関与するかを学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>Freshening の品質基準の理解</strong>
+          <span>シンガポールのスタートアップからパーソナルケア・衛生ソリューションのグローバルリーダーへと成長した同社のエクセレンスへのコミットメントを学びます。</span>
+        </li>
+        <li>
+          <strong>サステナブル生産手法の探究</strong>
+          <span>生分解性素材の採用や先端技術の活用など、Freshening の環境配慮型の高品質衛生用品づくりを学びます。</span>
+        </li>
+        <li>
+          <strong>衛生分野の未来のイノベーションの示唆</strong>
+          <span>サステナビリティを軸に同社が推進するイノベーションから、健康でグリーンな未来に向けたパーソナルケア・衛生分野の新しい可能性を発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p36">
+        <div class="program-icon">⚙</div>
+        <div class="program-body">
+          <h3 class="program-name">Garuda Robotics（産業用ドローン）</h3>
+          <p class="program-name-en">Garuda Robotics</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">製造・エンジニアリング</span>
+        <span class="tag tag-tech">ロボティクス</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Garuda Roboticsの訪問では、創業者・共同創業者によるシェアリングで、同社のビジョンとドローン技術領域でのイノベーションの旅をスタート。創業の経緯、課題、最先端のドローン・ソリューション開発における大きなブレークスルーを聞けます。続くQ&amp;Aで創業者と直接対話し、ドローン技術の応用分野や未来の動向を深掘り。建設・農業・物流・防衛などの業界での実例も体感できる、起業家精神に触れるセッションです。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>ドローン技術イノベーションの理解</strong>
+          <span>ドローン技術の最新イノベーションを学び、技術進化が各業界で効率を高めデータ収集を変革する仕組みを探究します。</span>
+        </li>
+        <li>
+          <strong>実世界の応用の探究</strong>
+          <span>農業・インフラ・セキュリティなど多様な分野でのドローン技術の応用例を学び、Garuda Roboticsがオーダーメイドのソリューションで業界課題に応える手法を理解します。</span>
+        </li>
+        <li>
+          <strong>起業家の旅の示唆</strong>
+          <span>創業者とのQ&amp;Aを通じて、競争激しいドローン市場でGaruda Roboticsを成功へ導いた戦略的意思決定の起業ストーリーから学びます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p37">
+        <div class="program-icon">⚙</div>
+        <div class="program-body">
+          <h3 class="program-name">Hyundai Motor Group Innovation Center Singapore（HMGICS）</h3>
+          <p class="program-name-en">Hyundai Motor Group Innovation Center</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">製造・エンジニアリング</span>
+        <span class="tag tag-tech">AI、自動化</span>
+        <span class="tag tag-duration">所要時間 1.5 時間</span>
+          </div>
+          <p class="program-about">Hyundai Motor Singaporeを訪問し、モビリティと自動車イノベーションの未来を包括的に体験。世界有数の自動車メーカーである同社は、電気自動車（EV）とサステナブルな輸送ソリューションへのシフトを牽引しています。最先端の製造とテクノロジー、EV・スマートモビリティ・エコフレンドリーなイノベーションへの注力を学習。電動パワートレイン、スマート運転システム、2045年までのカーボンニュートラル達成戦略、自動運転とコネクテッドカーの最新動向に触れられます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>EVテクノロジーの理解</strong>
+          <span>パフォーマンスと効率を高める先進バッテリーシステム・パワートレイン開発など、Hyundaiの電気自動車技術のイノベーションを学びます。</span>
+        </li>
+        <li>
+          <strong>モビリティにおけるサステナビリティの探究</strong>
+          <span>カーボンニュートラル達成に向けた、エコフレンドリーな車両デザインと環境配慮型の生産手法など、Hyundaiの包括的なサステナブル輸送アプローチを学びます。</span>
+        </li>
+        <li>
+          <strong>スマートモビリティの未来との関わり</strong>
+          <span>Hyundaiの自動運転とスマートモビリティ・ソリューションを応用し、都市交通と自動車産業の未来を変える技術を探究します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p38">
+        <div class="program-icon">⚙</div>
+        <div class="program-body">
+          <h3 class="program-name">Nanyang Technological University（NTU）MAE Lab</h3>
+          <p class="program-name-en">Nanyang Technological University (NTU)</p>
+          <div class="program-tags">
+        <span class="tag tag-type">高等教育機関</span>
+        <span class="tag tag-sector">製造・エンジニアリング</span>
+        <span class="tag tag-tech">ロボティクス、3Dプリンティング、IoT</span>
+        <span class="tag tag-duration">所要時間 3 時間</span>
+          </div>
+          <p class="program-about">NTUの機械・航空工学（MAE）ラボ体験プログラム。Innovation Lab、Robotics Research Lab、Singapore Centre for 3D Printingなどガイド付きラボツアーに加え、Beacon Glider、ドローン・プログラミング、3Dプリンティングのハンズオン・ワークショップを実施。リアルタイムで問題解決力を試す模擬講義もあり、エンジニアリングの主要概念を実践的に学べる、ハンズオン学習と実世界応用が融合した特別プログラムです。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>エンジニアリングの最先端技術の理解</strong>
+          <span>3Dプリンティング・ロボティクス・自律システムなど最先端技術を、ラボ訪問・ハンズオンワークショップ・業界エキスパートとのディスカッションを通じて学びます。</span>
+        </li>
+        <li>
+          <strong>ハンズオン体験による実践スキルの探究</strong>
+          <span>グライダー製作、ドローンのプログラミング、Arduinoベースシステムの組み立てなど、実世界のエンジニアリングスキルと技術的能力を強化する活動を体験します。</span>
+        </li>
+        <li>
+          <strong>問題解決とイノベーションの示唆</strong>
+          <span>先端研究プロジェクト、模擬講義、課題解決演習、仲間やメンターとの協働活動を通じて、批判的思考と革新的アプローチを身につけます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p39">
+        <div class="program-icon">⚙</div>
+        <div class="program-body">
+          <h3 class="program-name">Shimano（シマノ・ミュージアムツアー）</h3>
+          <p class="program-name-en">Shimano Singapore</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">製造・エンジニアリング</span>
+        <span class="tag tag-tech">製造、自動化</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">シマノ・ミュージアムのガイド付きツアーで、自転車とサイクリング技術の歴史と発展に迫ります。100年以上の歴史を持つシマノは、サイクリング業界のリーディング・メーカー。自転車部品の進化、シマノが世界中のサイクリング体験を高めるために示してきたイノベーションと職人技を体感できます。サイクリング業界を形作ってきた主要マイルストーン、現代の自転車設計や走行への影響を学習。サステナブルな交通手段・スポーツとしてのサイクリングの重要性に触れる、シマノならではの没入型展示です。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>自転車の歴史の理解</strong>
+          <span>自転車と部品の進化を学び、現代のサイクリング実務とデザインに影響を与えた業界の主要マイルストーンを探究します。</span>
+        </li>
+        <li>
+          <strong>シマノのイノベーションの探究</strong>
+          <span>シマノの先進的テクノロジーとその走行性能への影響、世界中のサイクリング体験向上への同社のコミットメントを学びます。</span>
+        </li>
+        <li>
+          <strong>サイクリングの重要性の示唆</strong>
+          <span>サステナブルな移動手段でありポピュラーなスポーツでもあるサイクリングの意義を発見し、環境への貢献を理解します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p40">
+        <div class="program-icon">⚙</div>
+        <div class="program-body">
+          <h3 class="program-name">Weston Robot（ロボティック・ラーニングジャーニー）</h3>
+          <p class="program-name-en">Weston Robot</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">製造・エンジニアリング</span>
+        <span class="tag tag-tech">ロボティクス、自動化</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Weston Robotの「Robotic Learning Journey」は、ロボティクスのダイナミックな世界に触れる没入型体験プログラム。ロボティクスの歴史・原理・応用の基礎知識を学びつつ、エクソスケルトン・3Dプリンティング・LiDAR/レーダーなどの先進センサー技術を探究します。AI搭載ロボットやウェアラブル・エクソスケルトンとのインタラクションを含むライブデモで、ハンズオン的にロボティクスの可能性を体感。業界横断的なロボティクスの応用と、研究・エンジニアリング・自動化分野でのキャリアパスを発見できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>ロボティクス技術の理解</strong>
+          <span>エクソスケルトンやLiDARなどのセンサーといったイノベーションが業界を形作り課題を解決する仕組みなど、ロボティクスの原理と応用を学びます。</span>
+        </li>
+        <li>
+          <strong>ロボティック・システムの探究</strong>
+          <span>自律清掃マシンからAIドリブンのパトロールロボットまで、現代ロボットの多様な機能と、各分野で生産性を高める役割を学びます。</span>
+        </li>
+        <li>
+          <strong>未来のイノベーターへの示唆</strong>
+          <span>ロボティクスが業界を変革する仕組みと、研究・エンジニアリング・自動化分野での潜在的キャリアパスを発見し、創造性を刺激します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p41">
+        <div class="program-icon">🎬</div>
+        <div class="program-body">
+          <h3 class="program-name">TrueWorld Studios（VFX・アニメーション・スタジオ）</h3>
+          <p class="program-name-en">TrueWorld Studios</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">メディア・エンタメ</span>
+        <span class="tag tag-tech">3Dアニメーション、VR、AR</span>
+        <span class="tag tag-duration">所要時間 2 時間</span>
+          </div>
+          <p class="program-about">True World Studiosは、視覚効果（VFX）・アニメーション・没入型体験を専門とする、メディア・エンタメ業界の最前線に立つスタジオ。最先端技術と芸術的ビジョンを融合し、映画・広告・インタラクティブメディア向けの息をのむビジュアルを生み出しています。3Dアニメーション・VR・ARなどの先進技術を活用し、観客を魅了するエンゲージングなコンテンツを制作する手法、コンセプト開発から最終納品までのプロダクションパイプラインを学べる、デジタル・ストーリーテリングの裏側に触れられるセッションです。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>クリエイティブ・プロセスの理解</strong>
+          <span>True World Studiosが技術と芸術性を組み合わせて、多様なメディア向けに高品質なビジュアル・コンテンツを提供し、ストーリーテリングのインパクトを高める手法を学びます。</span>
+        </li>
+        <li>
+          <strong>先進技術の探究</strong>
+          <span>3Dアニメーション・VR・ARなどの革新的ツールが、観客を魅了する没入型でエンゲージングな体験をどう生み出しているかを学びます。</span>
+        </li>
+        <li>
+          <strong>コラボレーティブ・メディア制作への参加</strong>
+          <span>アーティストと技術者が協働してクリエイティブの限界を押し広げる True World Studios のワークフローを応用し、デジタル・ストーリーテリングと視覚効果のイノベーションを推進する手法を理解します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p42">
+        <div class="program-icon">🤝</div>
+        <div class="program-body">
+          <h3 class="program-name">FoodBank Singapore（食料寄付プラットフォーム）</h3>
+          <p class="program-name-en">FoodBank Singapore</p>
+          <div class="program-tags">
+        <span class="tag tag-type">公益機関（IPC）</span>
+        <span class="tag tag-sector">ソーシャルエンタープライズ</span>
+        <span class="tag tag-tech">その他</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">FoodBank Singaporeは、コミュニティの食料不足という課題に取り組む非営利団体。小売業者・メーカー・F&amp;B業界などから余剰食品を集め、必要とする人々に再配布。食品ロスを減らしつつ、誰もが食事できる社会を目指しています。食料の収集・保管・配布のオペレーション、地元の慈善団体やコミュニティグループとのパートナーシップなど、ソーシャル・インパクトの最前線を見学。CSRプロジェクトとしても活用できる実践型の社会貢献体験です。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>食料安全保障の理解</strong>
+          <span>食料不足の課題を学び、FoodBank Singaporeが持続可能な食料アクセスを提供する革新的ソリューションでこの課題にどう取り組んでいるかを理解します。</span>
+        </li>
+        <li>
+          <strong>食料再配布の探究</strong>
+          <span>余剰食品を効率的に収集・保管・配布するプロセスを学び、必要とする地域社会へリソースをどう届けるかを理解します。</span>
+        </li>
+        <li>
+          <strong>コミュニティ協業の示唆</strong>
+          <span>FoodBank Singaporeが地元組織・慈善団体・コミュニティグループとのパートナーシップを育み、食料支援プログラムの強化とサステナビリティをどう推進しているかを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p43">
+        <div class="program-icon">🤝</div>
+        <div class="program-body">
+          <h3 class="program-name">Wateroam（清潔な水を届けるソーシャル・エンタープライズ）</h3>
+          <p class="program-name-en">Wateroam</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">ソーシャルエンタープライズ</span>
+        <span class="tag tag-tech">その他</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Wateroamは2014年にNUSの学生が創業した、シンガポール発のソーシャル・エンタープライズ。災害地・農村部などへの清潔な飲料水の迅速な供給に注力しています。革新的な水ろ過装置「ROAMfilter™ Plus」「ROAMfilter™ Ultra」が、清潔な水へのアクセスが限られた地域社会に大きなインパクトをもたらしてきました。Red Cross、World Visionなどとの主要パートナーシップで、38ヶ国・10万人以上の生活向上に貢献。NGO・企業・政府と連携した、社会的企業の運営手法と情熱的なチームの取り組みを学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>水ろ過テクノロジーの理解</strong>
+          <span>Wateroamの革新的なROAMfilter™システムが、遠隔地・支援が必要な地域でどう効率的かつサステナブルな清潔水アクセスを提供するかを学びます。</span>
+        </li>
+        <li>
+          <strong>パートナーシップによるグローバル・インパクトの探究</strong>
+          <span>NGO・企業・政府と連携して清潔な水アクセスを推進し、38ヶ国の地域社会の生活向上に貢献するWateroamの取り組みを学びます。</span>
+        </li>
+        <li>
+          <strong>SDGsへの貢献の示唆</strong>
+          <span>革新的ソリューションと世界中の地域コミュニティ支援活動を通じて、UN SDG6（安全な水と衛生）達成に向けたWateroamのコミットメントを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p44">
+        <div class="program-icon">♻</div>
+        <div class="program-body">
+          <h3 class="program-name">CREUSE（サーキュラーエコノミー・スタートアップ）</h3>
+          <p class="program-name-en">CREUSE</p>
+          <div class="program-tags">
+        <span class="tag tag-type">スタートアップ</span>
+        <span class="tag tag-sector">サステナビリティ</span>
+        <span class="tag tag-tech">製造、サステナビリティ</span>
+        <span class="tag tag-duration">所要時間 1.5 - 2 時間</span>
+          </div>
+          <p class="program-about">Creuseは、サーキュラーエコノミーとサステナブルな実務のハンズオン体験を提供するスタートアップ。安全ブリーフィングとサステナビリティの紹介でスタートし、Creuseの革新的なサーキュラーエコノミー施策を深掘り。続いて廃棄物を価値あるエコフレンドリーな製品にアップサイクルする工場ツアーで、廃棄物削減と環境負荷最小化への同社の取り組みを見学できます。リサイクル素材を使ったハンズオン・プロジェクトで、サーキュラーエコノミーの概念を実体験する研修にも最適なプログラムです。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>サーキュラーエコノミー概念の理解</strong>
+          <span>廃棄物削減・資源効率化・サステナブルな生産実務など、今日の業界に関連するサーキュラーエコノミーの基本原則を学びます。</span>
+        </li>
+        <li>
+          <strong>サステナブル製造の探究</strong>
+          <span>工場ツアーで革新的なアップサイクル・プロセスを学び、サステナビリティ目標と環境スチュワードシップへの貢献を理解します。</span>
+        </li>
+        <li>
+          <strong>実践的サステナビリティへの参加</strong>
+          <span>リサイクル素材を使ったハンズオン・プロジェクトでサーキュラーエコノミーの概念を応用し、実世界のサステナブルなソリューションと創造性を発揮します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p45">
+        <div class="program-icon">♻</div>
+        <div class="program-body">
+          <h3 class="program-name">Green Lab Singapore（サステナブル製造）</h3>
+          <p class="program-name-en">Green Lab</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">サステナビリティ</span>
+        <span class="tag tag-tech">その他</span>
+        <span class="tag tag-duration">所要時間 2 時間</span>
+          </div>
+          <p class="program-about">Green Lab Singaporeはサステナブル・イノベーションの最前線。最新鋭の工場のガイド付きツアー（90分）で、自然素材がサステナブルな製品へ変わるプロセスを見学。環境負荷を低減しグリーンな暮らしを促進する革新的技術を学べます。続く30分のハンズオン・ワークショップでは、自然素材を使って自分のエコフレンドリーな製品を製作。サステナビリティ・グリーンイノベーション・責任ある生産に関心のある方に最適な、学びと創造性を融合した体験プログラムです。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>サステナブル製造の理解</strong>
+          <span>自然素材がどうサステナブルな製品へと加工されるかを探究し、責任ある革新的な製造実務への意識を高めます。</span>
+        </li>
+        <li>
+          <strong>学びを通したエコフレンドリー手法の探究</strong>
+          <span>ガイド付き体験で、効果的なエコフレンドリー・ソリューションを支えるサステナブル素材と革新的技術を学び、実用的なサステナビリティ理解を深めます。</span>
+        </li>
+        <li>
+          <strong>ハンズオン応用への参加</strong>
+          <span>自然素材を使った製品づくりで知識を応用し、必須のサステナブル実務を体得。今日の製造ランドスケープにおける環境責任の価値を強調します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p46">
+        <div class="program-icon">♻</div>
+        <div class="program-body">
+          <h3 class="program-name">Vidacity（サステナブル都市ソリューション体験）</h3>
+          <p class="program-name-en">Vidacity</p>
+          <div class="program-tags">
+        <span class="tag tag-type">中小企業（SME）</span>
+        <span class="tag tag-sector">サステナビリティ</span>
+        <span class="tag tag-tech">その他</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Vidacity Learning Journeyは、専門家のガイドで、シンガポールのサステナブル都市ソリューションと環境実務を探究する機会。エコフレンドリーな建築デザイン、廃棄物管理戦略、省エネシステムが、都市開発にどう統合されているかを実体験します。インタラクティブな現地ツアーとディスカッションを通じて、都市に変化をもたらす実世界のサステナビリティ応用を深掘り。参加者が自分の組織やコミュニティにサステナブルな実務を取り入れるためのインスピレーションを得られるプログラムです。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>サステナブル都市ソリューションの理解</strong>
+          <span>エコフレンドリーな建築デザイン・廃棄物管理システム・省エネ技術が、グリーンな都市づくりにどう貢献しているかを学びます。</span>
+        </li>
+        <li>
+          <strong>環境実務の探究</strong>
+          <span>都市プロジェクトへのサステナブルな実務の統合を学び、Vidacityがシンガポールの都市環境課題に革新的ソリューションでどう取り組んでいるかを理解します。</span>
+        </li>
+        <li>
+          <strong>サステナブルな未来の示唆</strong>
+          <span>Vidacityのサステナビリティへのコミットメントが、個人や組織のエコ・コンシャスな実務採用を促し、環境責任への深い結びつきを生む仕組みを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p47">
+        <div class="program-icon">🛰</div>
+        <div class="program-body">
+          <h3 class="program-name">HeyMax（AIカスタマーエンゲージメント・プラットフォーム）</h3>
+          <p class="program-name-en">Heymax</p>
+          <div class="program-tags">
+        <span class="tag tag-type">スタートアップ</span>
+        <span class="tag tag-sector">テクノロジー</span>
+        <span class="tag tag-tech">AI</span>
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">HeyMaxはAI技術を活用したカスタマーインタラクション自動化プラットフォーム。チャットボットやバーチャル・アシスタントで顧客対応を効率化し、各業界でユーザー体験を向上させています。自然言語処理（NLP）と機械学習でパーソナライズされた応答とサポートを実現する仕組み、リテール・ホスピタリティ・ヘルスケアなどの業界でAIが効率と顧客満足度をどう高めているかを学習。創業者から直接、AI×カスタマーエンゲージメントの最前線と急成長スタートアップの戦略を聞ける機会です。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>AIアプリケーションの理解</strong>
+          <span>HeyMaxがAIを活用してカスタマーインタラクションを自動化し、複数業界でエンゲージメントと効率を高める仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>顧客体験の強化</strong>
+          <span>AIドリブンなパーソナライゼーションがコミュニケーションとサポートを効率化し、各顧客のニーズに合った体験を提供する仕組みを学びます。</span>
+        </li>
+        <li>
+          <strong>ビジネス効率の示唆</strong>
+          <span>AI技術が業務効率と顧客満足度の向上に与えるインパクトを発見し、競争激しい市場でAIが持つ変革の可能性を理解します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p48">
+        <div class="program-icon">🚍</div>
+        <div class="program-body">
+          <h3 class="program-name">Tower Transit（Bulim Bus Depotツアー）</h3>
+          <p class="program-name-en">Tower Transit</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">交通・運輸</span>
+        <span class="tag tag-tech">その他</span>
+        <span class="tag tag-duration">所要時間 1.5 時間</span>
+          </div>
+          <p class="program-about">Bulim Bus Depotツアーは、Tower Transitが運営するシンガポール主要バス事業の舞台裏を見学するエクスクルーシブ・セッション。バス整備・運行スケジュール・安全で効率的な輸送を支える各種テクノロジーなど、デポのオペレーションを探究できます。サステナビリティとイノベーションへの取り組み、デポの日常業務、公共交通が交通混雑緩和とエコフレンドリーな都市移動の促進に果たす役割を、現場スタッフから学べる、都市公共交通の運営を体感できるプログラムです。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>バス運行の理解</strong>
+          <span>整備・スケジューリング・路線管理など、バス事業の主要プロセスと、輸送の効率と信頼性向上における重要性を学びます。</span>
+        </li>
+        <li>
+          <strong>サステナビリティ実務の探究</strong>
+          <span>Tower Transitのデポ内でのサステナビリティとエコフレンドリーな取り組みを学び、輸送の環境負荷低減への貢献を理解します。</span>
+        </li>
+        <li>
+          <strong>公共交通の役割の示唆</strong>
+          <span>都市モビリティにおける公共交通の役割を発見し、混雑緩和とよりグリーンで持続可能な都市シンガポールへの貢献を理解します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p49">
+        <div class="program-icon">✈</div>
+        <div class="program-body">
+          <h3 class="program-name">lyf one-north Singapore（次世代コリビング）</h3>
+          <p class="program-name-en">Lyf one-north - Ascott Group</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">旅行・ホスピタリティ</span>
+        <span class="tag tag-tech">デジタルトランスフォーメーション</span>
+        <span class="tag tag-duration">所要時間 2 時間</span>
+          </div>
+          <p class="program-about">lyf one-north Singaporeは、次世代トラベラーとデジタルノマド向けに設計された活気あるコリビング・スペース。コワーキングエリア「Connect」、ソーシャルキッチン「Bond」など、入念に設計された共用空間で、住人とゲストの強いコミュニティ感とコラボレーションを育みます。創造性と共有生活を促す革新的なデザイン要素、現代のライフスタイルへの対応、シンガポールのイノベーション地区との統合など、新しい宿泊業態の最前線を体感できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>コリビング概念の理解</strong>
+          <span>コリビング空間の基本原則と、都市環境における現代のトラベラーとデジタルノマドのニーズへの対応方法を学びます。</span>
+        </li>
+        <li>
+          <strong>コミュニティ・ビルディング機能の探究</strong>
+          <span>住人とゲストの帰属感・コラボレーション・創造性を育む共用空間や革新的なデザイン要素を学び、コリビング体験の本質を理解します。</span>
+        </li>
+        <li>
+          <strong>都市イノベーションの示唆</strong>
+          <span>lyf one-northがシンガポールのイノベーション地区にどうシームレスに統合され、活気ある環境でライフスタイルとコミュニティ・エンゲージメントを豊かにしているかを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p50">
+        <div class="program-icon">✈</div>
+        <div class="program-body">
+          <h3 class="program-name">Singapore Airlines Academy（SIA研修機関）</h3>
+          <p class="program-name-en">Singapore Airlines Academy</p>
+          <div class="program-tags">
+        <span class="tag tag-type">多国籍企業（MNC）</span>
+        <span class="tag tag-sector">旅行・ホスピタリティ</span>
+        <span class="tag tag-tech">VR/AR</span>
+        <span class="tag tag-duration">所要時間 3 時間</span>
+          </div>
+          <p class="program-about">世界で最も評価される航空会社の一つ、Singapore Airlinesの研修機関。70年以上のサービスエクセレンスを基盤に、航空業界を越え多様な業界向けのトレーニングを提供しています。エクセレンス文化の醸成に注力した綿密な研修プログラム、サービスエクセレンス・デジタル変革・イノベーションを網羅するカリキュラムで、世界クラスのホスピタリティ・トレーニングを他業界の組織が活用する方法を学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>サービスエクセレンスの理解</strong>
+          <span>Singapore Airlines Academyが、同社の高評価なカスタマーエクスペリエンス基準に基づいてサービスエクセレンスの研修をどう実施しているかを学びます。</span>
+        </li>
+        <li>
+          <strong>オペレーションとリーダーシップ開発の探究</strong>
+          <span>Academyが、チームを効果的にマネジメントし業務プロセスを最適化するためのスキルを、リーダーにどう授けているかを学びます。</span>
+        </li>
+        <li>
+          <strong>他業界への応用の示唆</strong>
+          <span>Singapore Airlinesの研修手法が業界を越えてどう応用され、サービス品質と業務効率の向上に貢献しているかを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+<!-- ========== WORKSHOPS ========== -->
+  <section id="workshops" class="programs-section">
+    <div class="section-head">
+      <span class="eyebrow">HANDS-ON WORKSHOPS</span>
+      <h2>ハンズオン・ワークショップ<br><span class="title-en">Hands-on Workshops</span></h2>
+      <div class="divider"></div>
+      <p class="section-count"><span class="num">12</span>件のプログラム</p>
+    </div>
+    <div class="program-grid">
+      <article class="program-card" id="p52">
+        <div class="program-icon">🥢</div>
+        <div class="program-body">
+          <h3 class="program-name">伝統醤油づくり体験</h3>
+          <p class="program-name-en">Artisan Sauce Making</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 3 時間</span>
+          </div>
+          <p class="program-about">1950年代から世代を超えて受け継がれてきた伝統的な醤油づくり技法を学ぶ、没入型ハンズオン・ワークショップ。保存料不使用・天然原料のみのユニークな発酵プロセスを探究し、熟練の職人の指導のもと、自分でフレーバーを組み合わせて本格的な醤油を作ります。アジア料理におけるソースの文化的意義、多様なフレーバープロファイル、発酵プロセスを観察する施設ツアーも含まれ、手づくりの醤油ボトルを持ち帰れます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>ソース発酵の技の理解</strong>
+          <span>職人技の醤油づくりを定義する伝統的な発酵プロセスと主要原料の役割を学び、その豊かな歴史とクラフトマンシップを探究します。</span>
+        </li>
+        <li>
+          <strong>フレーバープロファイルとソースの種類の探究</strong>
+          <span>様々な発酵ソースのフレーバープロファイルを識別する方法を学び、料理を引き立てる多彩な活用法を理解します。</span>
+        </li>
+        <li>
+          <strong>パーソナライズ醤油づくりへの参加</strong>
+          <span>ハンズオンの技法を活用して、伝統的な手法で自分だけのオリジナル醤油ブレンドを作り、好みに合ったカスタム・フレーバーを完成させます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p53">
+        <div class="program-icon">🔧</div>
+        <div class="program-body">
+          <h3 class="program-name">自転車整備の基本ワークショップ</h3>
+          <p class="program-name-en">Basic Bicycle Maintenance</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 2 時間</span>
+          </div>
+          <p class="program-about">あらゆるレベルのサイクリング愛好者向けの、自転車基本整備ワークショップ。熟練のサイクリング専門家のもと、自転車を最適な状態に保つための重要な整備技術を学びます。清掃・潤滑・ブレーキやギアの調整など重要トピックを網羅し、日常点検の実践方法を習得。安全で快適なライドのための知識を身につける、インタラクティブなデモンストレーションとハンズオンの構成です。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>主要部品の理解</strong>
+          <span>自転車の基本部品と、それぞれが性能にどう寄与しているかを学び、自転車メカニクスのしっかりした基礎を築きます。</span>
+        </li>
+        <li>
+          <strong>基本整備スキルの探究</strong>
+          <span>清掃・潤滑・ブレーキやギアの調整など、自転車を最良の状態に保ち寿命を延ばすための必須メンテナンス技術を学びます。</span>
+        </li>
+        <li>
+          <strong>定期メンテナンス計画への参加</strong>
+          <span>長期にわたり自転車の安全と効率を維持するための、自分専用のメンテナンス・チェックリストを作成して知識を応用します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p54">
+        <div class="program-icon">🚴</div>
+        <div class="program-body">
+          <h3 class="program-name">バイク・クルーズ（サイクリングツアー）</h3>
+          <p class="program-name-en">Bike Cruise</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 2 - 3 時間</span>
+          </div>
+          <p class="program-about">シンガポールの景勝地を巡るユニークなサイクリング・ワークショップ。風光明媚なルートを熟練ガイドと共に走り、自然の美しさを楽しみながら走行スキルを磨きます。レベルを問わず参加でき、安全走行と効率的なペダリングに焦点を当てたグループ・ライド。ローカルの植物や動物について学び、ルート沿いの主要観光スポットで休憩。家族や友人との外出にも最適なエクスペリエンスです。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>安全なサイクリングの理解</strong>
+          <span>あらゆる地形・環境で安全かつ楽しいサイクリングを実現するための、主要な安全のコツとテクニックを学びます。</span>
+        </li>
+        <li>
+          <strong>景勝ルートの探究</strong>
+          <span>シンガポール屈指の美しいサイクリング・ルートを学び、街の景勝スポットや隠れた名所の探訪を楽しみます。</span>
+        </li>
+        <li>
+          <strong>グループ・サイクリングのマナーへの参加</strong>
+          <span>集団走行を尊重を持って進めるためのグループ・サイクリングのマナーを応用し、円滑なコミュニケーションと参加者全員のポジティブな体験を実現します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p55">
+        <div class="program-icon">☕</div>
+        <div class="program-body">
+          <h3 class="program-name">コーヒー鑑賞ワークショップ</h3>
+          <p class="program-name-en">Coffee Appreciation</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 1.5 時間</span>
+          </div>
+          <p class="program-about">スペシャルティコーヒーの魅力的な世界に触れるワークショップ。コーヒー栽培地域での起源から完璧な一杯に至るまでの綿密なプロセスを、熟練トレーナーのもと辿ります。コーヒーのテイスティングを通じてフレーバープロファイルを識別し、基本的な抽出技術を習得。さらに、倫理的なソーシングとサステナブルな実務、責任あるコーヒー生産が農家のコミュニティを支え、環境スチュワードシップとソーシャル・インパクトを促進する仕組みも学べる、教育とサステナビリティを融合したセッションです。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>チームの連携性の理解</strong>
+          <span>コミュニケーション・信頼・コラボレーションが組織の成功にどう寄与するかなど、効果的なチームワークを支える要素を学びます。</span>
+        </li>
+        <li>
+          <strong>自己成長の探究</strong>
+          <span>感情的知性とレジリエンスを高める戦略を学び、職場で個人とチームのパフォーマンスを向上させる主要スキルを身につけます。</span>
+        </li>
+        <li>
+          <strong>研修プログラムへの参加</strong>
+          <span>チーム内のコラボレーション・エンゲージメント・継続的成長を強化するパーソナライズ研修プログラムの価値を応用し、ポジティブな組織文化を育てます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p56">
+        <div class="program-icon">🍫</div>
+        <div class="program-body">
+          <h3 class="program-name">DIYチョコレートバーづくり</h3>
+          <p class="program-name-en">DIY Chocolate Bar Making</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 2 時間</span>
+          </div>
+          <p class="program-about">チョコレートを作るアートを探究する、創造性とハンズオン学習のワークショップ。チョコレートのテンパリングの基本から、自分だけのチョコ製作までの様々な体験を提供。日常を離れて、チョコレートづくりとテイスティングの喜びに浸れます。チョコレートの歴史、生産技術、フレーバーの組み合わせなど多様な側面を学び、自分の創造的なチョコレートを成形・装飾・パーソナライズできます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>チョコレートづくりの理解</strong>
+          <span>高品質なカカオ豆の選定からテンパリングや成形の技法まで、プレミアムなチョコレート製造のプロセスを学びます。</span>
+        </li>
+        <li>
+          <strong>クリエイティブ・フレーバーの探究</strong>
+          <span>チョコレートに加えられる多様なフレーバーや素材を学び、ワークショップでユニークなチョコレート作品を創ります。</span>
+        </li>
+        <li>
+          <strong>ハンズオン体験への参加</strong>
+          <span>自分のチョコレートを成形・装飾・パーソナライズするハンズオン活動でチョコレートづくりのスキルを応用し、創造性とクラフトへの理解を深めます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p57">
+        <div class="program-icon">🤲</div>
+        <div class="program-body">
+          <h3 class="program-name">フードドネーション・ドライブ</h3>
+          <p class="program-name-en">Food Donation Drive</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 1 - 3 時間</span>
+          </div>
+          <p class="program-about">コミュニティ・フードバンクと協働する社会貢献型ハンズオン体験。食料不足に直面する人々を支援するため、参加者は最低100パック（各8〜10アイテム）の必需品の梱包・配布に取り組みます。フードバンクのオペレーションと脆弱な人々への支援における重要な役割を学習。チームワークとコラボレーションの重要性を体感し、共感とソーシャル・インパクトについての理解を深めるCSR活用にも最適なプログラムです。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>食料安全保障の理解</strong>
+          <span>食料不足の課題を学び、飢餓に取り組み、支援が必要な人々への持続可能な食料アクセスを提供する革新的ソリューションがどう実施されているかを理解します。</span>
+        </li>
+        <li>
+          <strong>食料再配布の探究</strong>
+          <span>余剰食品の収集・保管・配布の詳細プロセスを学び、リソースを最大限活用し必要な人々に効率的に届ける仕組みを理解します。</span>
+        </li>
+        <li>
+          <strong>コミュニティ・パートナーシップへの参加</strong>
+          <span>地元組織・慈善団体・コミュニティグループとの連携の重要性を応用し、食料支援プログラムの強化とサステナビリティを促進し、食料安全保障に長期的なインパクトをもたらします。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p58">
+        <div class="program-icon">🎨</div>
+        <div class="program-body">
+          <h3 class="program-name">GoodWorks（アートで社会変革）</h3>
+          <p class="program-name-en">GoodWorks</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 2 時間</span>
+          </div>
+          <p class="program-about">GoodWorks Ltd.は、アートとコミュニティ支援を組み合わせ、ポジティブな変革を呼び起こす社会的企業。同社のフラッグシップ・イニシアティブ「Lion's Pride」は、アート・ワークショップと、有名人がデザインしたユニークなマーライオン彫像、エクスクルーシブなマーチャンダイズを組み合わせ、シンガポールの恵まれないコミュニティのための認知度向上と資金調達を行います。President's Challengeを通じて地元の慈善団体を支援するこの取り組みで、アートが社会変革とCSRの触媒となる方法を学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>アートによる社会的インパクトの理解</strong>
+          <span>社会課題への意識を高め、意義あるコミュニティ支援を促す絆を生む、アートの力を学びます。</span>
+        </li>
+        <li>
+          <strong>キャンペーン開発の探究</strong>
+          <span>創造性と慈善を橋渡しし、長期的なポジティブ変革を推進する、インパクトのあるコミュニティ志向のキャンペーン設計の戦略を学びます。</span>
+        </li>
+        <li>
+          <strong>ソーシャル・エンタープライズ支援への参加</strong>
+          <span>地元の才能や組織とのパートナーシップが社会課題に効果的に取り組む方法を応用し、アート・イニシアティブが社会のレジリエンスをどう強化し、地域に持続可能なインパクトをもたらすかを示します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p59">
+        <div class="program-icon">🍄</div>
+        <div class="program-body">
+          <h3 class="program-name">マッシュルーム栽培ワークショップ</h3>
+          <p class="program-name-en">Grow Your Own Mushrooms</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 1.5 時間</span>
+          </div>
+          <p class="program-about">マッシュルーム栽培に特化したサステナブル農業の没入型体験。革新的なエコフレンドリー手法でグルメマッシュルームを栽培し、サーキュラーエコノミー実務を推進する農場を訪問。低廃棄物・サステナブル農業の実例を学べる、現代農業の手本を体感できます。マッシュルームの栽培から地元市場への流通までのファーム・トゥ・テーブルのプロセス、自動湿度制御やエコ包装などの先進農業技術を見学し、都市農業とサステナブルな食料生産の最新動向を理解できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>サステナブル農法の理解</strong>
+          <span>環境スチュワードシップと資源保全を優先するエコフレンドリーな手法に焦点を当てた、マッシュルーム栽培におけるサステナブル農法の実装を学びます。</span>
+        </li>
+        <li>
+          <strong>都市農業の探究</strong>
+          <span>都市環境の限られたスペースとリソースを最大限活用してグルメマッシュルームを栽培する、都市農業の革新的な手法を学びます。</span>
+        </li>
+        <li>
+          <strong>サーキュラーエコノミー実務への参加</strong>
+          <span>サーキュラーエコノミーの原則を応用して廃棄物を減らし、地元の食料エコシステムを支え、サステナブルな実務がレジリエンスとサステナブルな農業の未来にどう貢献するかを理解します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p60">
+        <div class="program-icon">🍦</div>
+        <div class="program-body">
+          <h3 class="program-name">アイスクリームづくり体験</h3>
+          <p class="program-name-en">Ice Cream Making</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 2 時間</span>
+          </div>
+          <p class="program-about">創造性と料理スキルを育む、職人技のアイスクリームの世界を探究するワークショップ。高品質な原料と情熱で作られる豊かで革新的なフレーバー、料理芸術における創造性の重要性を学びます。アイスクリーム製造施設のツアー、独自のフレーバー組み合わせの実験、自分の作品の試食まで、アイスクリームづくりのスキルとクリエイティビティを磨ける構成です。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>アイスクリーム製造の理解</strong>
+          <span>高品質な原材料の選定から、なめらかな食感を生む冷凍テクニックまで、アルチザン・アイスクリームづくりの全工程を学びます。</span>
+        </li>
+        <li>
+          <strong>フレーバー・イノベーションの探究</strong>
+          <span>多様なフレーバーや珍しい食材を組み合わせて、自分だけの個性的なアイスクリームを作る方法を学びます。</span>
+        </li>
+        <li>
+          <strong>クリエイティブ・テクニックへの参加</strong>
+          <span>ハンズオン形式で実際にアイスクリームを作り、さまざまなフレーバーや食感を試しながら自分のクリエイティブなアイデアを形にします。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p61">
+        <div class="program-icon">🌸</div>
+        <div class="program-body">
+          <h3 class="program-name">香水づくりワークショップ</h3>
+          <p class="program-name-en">Perfume Making</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">香水づくりのアートとサイエンスを探究する没入型ワークショップ。フローラル・ウッディ・オリエンタルなど多様な香りの世界に触れ、自分だけのシグネチャー香水を創作できます。プロの香水専門家のガイドで、エッセンシャル・オイルのブレンドと香りのファミリーを構成する主要要素を理解。個人にもグループにも最適な、記憶に残るクリエイティブな感覚の旅です。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>香水の基本の理解</strong>
+          <span>トップ・ミドル・ベースノートから、バランスの取れた印象的な香りを作るブレンド技法まで、香水創作の基本原則を学びます。</span>
+        </li>
+        <li>
+          <strong>香りのファミリーの探究</strong>
+          <span>フローラル・ウッディ・オリエンタルなど香りのファミリーのユニークな特徴を学び、それぞれが呼び起こす雰囲気と感情を理解します。</span>
+        </li>
+        <li>
+          <strong>シグネチャー・フレグランスの創作</strong>
+          <span>自分の好みと創造性を反映するノートの組み合わせで、ハンズオン・セッションでパーソナライズされた香水を作ります。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p62">
+        <div class="program-icon">🍶</div>
+        <div class="program-body">
+          <h3 class="program-name">醤油鑑賞ワークショップ</h3>
+          <p class="program-name-en">Soya Sauce Appreciation</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 2 時間</span>
+          </div>
+          <p class="program-about">アジア料理におけるソースのアートとサイエンスを称えるワークショップ。醤油・オイスターソース・チリソースなど、各種ソースの豊かなフレーバーと文化的意義を学びます。熟練シェフのガイドで、これらの調味料が料理体験をどう高めるかを探究し、フレーバー・テクスチャー・アロマを識別するハンズオン・テイスティングを実施。料理知識を豊かにし、アジア料理への深い洞察を得られる体験です。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>アジア料理のソースの理解</strong>
+          <span>象徴的なアジアのソースの文化的重要性と歴史的起源を学び、伝統料理でフレーバーとテクスチャーをどう高めるかを探究します。</span>
+        </li>
+        <li>
+          <strong>フレーバープロファイルの探究</strong>
+          <span>様々なソースの独特な香り・フレーバー・テクスチャーを識別し、本物のアジア料理への味覚と理解を磨きます。</span>
+        </li>
+        <li>
+          <strong>ソースペアリング技法への参加</strong>
+          <span>多様な食材とソースをペアリングする実践スキルを応用し、バランスの取れた風味豊かな料理・ダイニング体験を生み出します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p63">
+        <div class="program-icon">♻</div>
+        <div class="program-body">
+          <h3 class="program-name">アップサイクル・ワークショップ</h3>
+          <p class="program-name-en">Upcycling Workshop</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 3 - 4 時間</span>
+          </div>
+          <p class="program-about">アップサイクルとサステナブル・イノベーションの世界に触れる学びの体験。安全ブリーフィングとサステナビリティ施策の紹介でスタートし、サーキュラーエコノミーと廃棄物削減の重要性を理解。続く工場ツアーで、廃棄物がエコフレンドリーな製品にどう変わるかを見学。その後のアップサイクル・ワークショップで、リサイクル素材を使ったユニークで機能的な製品を製作し、パイログラフィー（焼き絵）で自分の作品をパーソナライズします。CSRやサステナビリティ研修にも適しています。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>サステナビリティ施策の理解</strong>
+          <span>サステナビリティ施策の重要性を学び、サーキュラーエコノミーが廃棄物削減で果たす役割と、アップサイクルが環境に与える影響を理解します。</span>
+        </li>
+        <li>
+          <strong>アップサイクル・プロセスの探究</strong>
+          <span>ガイド付き工場ツアーでアップサイクルに使われる革新的技法を学び、廃棄物がどうエコフレンドリーな製品に生まれ変わるか、実世界の応用を観察します。</span>
+        </li>
+        <li>
+          <strong>クリエイティブ・アップサイクルへの参加</strong>
+          <span>ハンズオン・ワークショップで創造性を応用し、パイログラフィーで製品をパーソナライズしながら、アップサイクルがサステナビリティと意味あるアート表現を促す仕組みを示します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+<!-- ========== TOURS ========== -->
+  <section id="tours" class="programs-section">
+    <div class="section-head">
+      <span class="eyebrow">GUIDED WALKS & TOURS</span>
+      <h2>ガイド付きツアー<br><span class="title-en">Guided Walks & Tours</span></h2>
+      <div class="divider"></div>
+      <p class="section-count"><span class="num">16</span>件のプログラム</p>
+    </div>
+    <div class="program-grid">
+      <article class="program-card" id="p65">
+        <div class="program-icon">🎨</div>
+        <div class="program-body">
+          <h3 class="program-name">ArtScience Museum（アートサイエンス・ミュージアム）</h3>
+          <p class="program-name-en">Art Science Musuem</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">シンガポールのArtScience Museumは、アート・サイエンス・文化・テクノロジーを美しく融合する象徴的な文化施設。21のギャラリーで、世界のリーディング機関と協業する芸術表現と科学探究を結ぶ展示を実施しています。蓮の花を模したエコフレンドリーな建築は、自然光を最適化するデザインで、創造性と知的好奇心、環境意識を喚起。アートとサイエンスの交差点を探究し、創造性が持続可能な未来にどう貢献できるかを考える、学際的コラボレーションを体感できる施設です。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>学際的探究</strong>
+          <span>アートとサイエンスの交差点を様々な展示を通じて調査し、両者の相互関連性を示す革新的なアイデアと協業をハイライトします。</span>
+        </li>
+        <li>
+          <strong>建築としての洞察</strong>
+          <span>蓮を模した建築の意義を分析し、エコフレンドリーな要素と来館者体験を高める役割を探究します。</span>
+        </li>
+        <li>
+          <strong>文化と環境への関わり</strong>
+          <span>美術館が創造性とサステナビリティ意識を促進する役割を理解し、アートとテクノロジーがサステナブルな実務にどう貢献し社会にポジティブな変化を呼び起こすかを考察します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p66">
+        <div class="program-icon">✈</div>
+        <div class="program-body">
+          <h3 class="program-name">Changi Airport: Jewelコネクション・ツアー</h3>
+          <p class="program-name-en">Changi Airport: The Jewel Connection</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 2.5 時間</span>
+          </div>
+          <p class="program-about">2013年以来「世界最高の空港」と評価されるChangi Airportのインサイダー・ツアー。航空旅行のエクセレンスを象徴するこの施設の発展ストーリー、イノベーション・効率性・顧客満足へのコミットメントを探究します。日々のオペレーションや旅行体験を高める最先端テクノロジーへの洞察に加え、自然とレジャーを融合した建築の傑作Jewel Changiを見学。世界最大級の屋内滝Rain Vortexや屋内庭園など、空港の枠を超える施設の魅力を体感できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>革新的な機能・サービス</strong>
+          <span>高度な旅客処理やシームレスな接続性など、Changi Airportを「世界最高の空港」たらしめる革新的な機能とサービスを理解します。</span>
+        </li>
+        <li>
+          <strong>サステナブルな実務</strong>
+          <span>空港運営全体で実施されている、省エネシステムや環境負荷を最小化するエコフレンドリーなデザイン要素などのサステナブルな実務を発見します。</span>
+        </li>
+        <li>
+          <strong>建築デザイン要素</strong>
+          <span>Jewel ChangiとChangi Airportの建築デザイン要素を探究し、モダンな美しさと機能性、自然と都市インフラの統合がユニークな旅行体験をどう生み出しているかを学びます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p67">
+        <div class="program-icon">🏮</div>
+        <div class="program-body">
+          <h3 class="program-name">チャイナタウン散策ツアー</h3>
+          <p class="program-name-en">Chinatown</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 2.5 時間</span>
+          </div>
+          <p class="program-about">チャイナタウンの歴史ある中心部を巡る旅。100年以上の歴史を持つショップハウスや象徴的な寺院が、シンガポールの過去を鮮明に物語ります。専門ガイドが、現代の活気あるコミュニティを築いた初期の中国系移民の魅力的な物語を共有。彼らのレジリエンスと決意が、チャイナタウンの豊かな文化的遺産の基礎を築きました。賑やかなストリートマーケットやホーカーセンターを散策しながら、中国系の慣習・伝統と、現代シンガポールに息づく歴史的遺産を学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>チャイナタウンの歴史的意義の理解</strong>
+          <span>初期の中国系移民がシンガポールの発展に果たした貢献と、彼らが乗り越えた課題に焦点を当てた、チャイナタウンの豊かな遺産を学びます。</span>
+        </li>
+        <li>
+          <strong>文化伝統の探究</strong>
+          <span>中国系の慣習・伝統が、地域コミュニティでどのように保存・適応され、シンガポールの多文化アイデンティティに貢献してきたかを理解します。</span>
+        </li>
+        <li>
+          <strong>主要ヘリテージ・サイトの特定</strong>
+          <span>チャイナタウンの重要な歴史的ランドマークを知り、シンガポールの文化的ランドスケープにおける重要性と地元の歴史保存における役割を理解します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p68">
+        <div class="program-icon">🕌</div>
+        <div class="program-body">
+          <h3 class="program-name">カンポンゲラム散策ツアー</h3>
+          <p class="program-name-en">Kampong Gelam</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 2.5 時間</span>
+          </div>
+          <p class="program-about">元々マレー王族のために設けられた歴史的地区、カンポンゲラムを巡るツアー。活気あるハジ・レーンで、伝統的なショップと現代的なヒップスター・カフェが共存する古と新の融合を発見。心を打つストリートアートが街を彩り、シンガポールのスカイラインを支配する壮大なモスクの数々を訪れます。旧王宮と城塞跡を探索し、マレー王族の遺産とシンガポールのオリジナル住民について学ぶことができます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>カンポンゲラムの歴史的意義の探究</strong>
+          <span>地区の王族のルーツ、旧王宮、シンガポールの文化的発展におけるマレー王族の豊かな歴史を学びます。</span>
+        </li>
+        <li>
+          <strong>マレー文化と遺産の理解</strong>
+          <span>マレーの伝統、シンガポールのオリジナル住民、活気ある文化的拠点としてのカンポンゲラムの意義について深い洞察を得ます。</span>
+        </li>
+        <li>
+          <strong>マレー料理とローカルフレーバーの発見</strong>
+          <span>Nasi PadangやTeh Tarikなどの象徴的なマレー料理について学び、その文化的・歴史的重要性とともに、活気あるローカル・フードシーンを体験します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p69">
+        <div class="program-icon">🪔</div>
+        <div class="program-body">
+          <h3 class="program-name">リトルインディア散策ツアー</h3>
+          <p class="program-name-en">Little India</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 2.5 時間</span>
+          </div>
+          <p class="program-about">活気と色彩あふれるリトルインディアの通りを歩く、没入型ウォーキング・ツアー。オリジナル建築と現代アートが融合する歴史ある通りや、路地裏に隠れた壁画を探訪します。専門ガイドが地区の豊かな歴史を案内し、神聖なヒンドゥー寺院を訪れてヒンドゥー教と聖なる儀式への理解を深めます。リトルインディアの光景・音・香りが心に残る体験を生み、文化的エンクレーブの中心部でシンガポールの多様な多文化ランドスケープの形成過程を学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>リトルインディアの歴史的意義の発見</strong>
+          <span>独特な建築遺産から、シンガポールの多文化ランドスケープ形成における役割まで、地区の豊かな歴史を学びます。</span>
+        </li>
+        <li>
+          <strong>ヒンドゥー教の慣習と寺院の理解</strong>
+          <span>神聖な寺院を訪れて宗教儀式を観察し、これらの慣習が地域コミュニティに持つ意義を学び、ヒンドゥー教への貴重な洞察を得ます。</span>
+        </li>
+        <li>
+          <strong>ローカル・フレーバーと祭りの体験</strong>
+          <span>リトルインディアの活気あるストリート文化を探究し、本格的なインドのスナックやスイーツを味わいながら、この色彩豊かな地区で祝われる主要な祭りの意義を発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p70">
+        <div class="program-icon">💧</div>
+        <div class="program-body">
+          <h3 class="program-name">Marina Barrage サステナビリティ・ギャラリー</h3>
+          <p class="program-name-en">Marina Barrage Sustainability Gallery</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 4 時間</span>
+          </div>
+          <p class="program-about">Marina BarrageのSustainable Singapore Galleryは、シンガポールのサステナビリティへの野心的な旅を探究する没入型施設。水管理・エネルギー効率・生物多様性・気候変動など多様な環境テーマを扱い、革新的戦略とマルチメディア展示でシンガポールのサステナブルな都市開発とリソース管理を紹介。インタラクティブな展示が、より緑豊かな未来へのコミットメントを示し、市民参加の重要性を強調します。日常生活でのエコフレンドリーな習慣の採用を促す、ガイド付きツアーと教育プログラムを提供しています。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>サステナブル都市開発の理解</strong>
+          <span>水保全・エネルギー効率・リソース管理に焦点を当てた、レジリエントな都市を作るためのシンガポールの包括的なサステナビリティ戦略を学びます。</span>
+        </li>
+        <li>
+          <strong>気候変動と環境責任</strong>
+          <span>クリーン技術とグリーン実務を用いて環境負荷を最小化し、エコフレンドリーな都市成長を支えるシンガポールの気候変動への取り組みを発見します。</span>
+        </li>
+        <li>
+          <strong>エコフレンドリーな実務の促進</strong>
+          <span>個人や組織のための実行可能なサステナブル実務への洞察を得て、日常の選択が自然資源の保全とよりグリーンで持続可能な未来にどう貢献するかを理解します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p71">
+        <div class="program-icon">⚓</div>
+        <div class="program-body">
+          <h3 class="program-name">Maritime Galleryガイドツアー</h3>
+          <p class="program-name-en">Maritime Gallery Guided Tour</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">Singapore Maritime Galleryは、シンガポールの海事歴史、業界の重要性、未来への展望を深く学べる施設。過去から現在の洞察、グローバル海事ハブとしての未来ビジョンまで、ストーリーが集結しています。シンガポールが小さな港から世界で最も賑わう港の一つへと進化した過程、海事業界が日常生活と世界貿易で果たす重要な役割を学習。先進テクノロジーとサステナブル実務がシンガポールの海事業界を牽引する仕組みを、エンゲージングな展示で見学できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>海事遺産の探究</strong>
+          <span>シンガポールの豊かな海事歴史と、地域貿易拠点から世界をリードするハブへと進化した港の歩みを学びます。</span>
+        </li>
+        <li>
+          <strong>業界インパクトの理解</strong>
+          <span>海事業界が日常生活・世界貿易・国際海事センターとしてのシンガポールのポジションで果たす重要な役割を発見します。</span>
+        </li>
+        <li>
+          <strong>未来への準備の体感</strong>
+          <span>シンガポールの海事業界を牽引する革新的テクノロジーとサステナブル実務への洞察を得て、世界規模での環境責任と競争力を理解します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p72">
+        <div class="program-icon">🏦</div>
+        <div class="program-body">
+          <h3 class="program-name">Monetary Authority of Singapore（MAS）ギャラリー訪問</h3>
+          <p class="program-name-en">Monetary Authority of Singapore (MAS)</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 1.5 時間</span>
+          </div>
+          <p class="program-about">シンガポール金融管理庁（MAS）のMAS Galleryで、シンガポール金融セクターの進化とMASの影響力ある役割の旅を体感。歴史的な遺物、インタラクティブな展示、マルチメディア・インスタレーション、教育プログラムを通じて、シンガポール金融の歴史を包括的に学べます。シンガポールを尊敬される世界的金融ハブに確立した戦略的施策と政策、金融セクターの現在のトレンド、フィンテックとブロックチェーンを含む将来の動向を発見できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>金融の進化の理解</strong>
+          <span>シンガポールの金融変革と、安定的で進歩的な金融セクターの確立に MAS が果たした極めて重要な役割を学びます。</span>
+        </li>
+        <li>
+          <strong>フィンテックと規制トレンドの探究</strong>
+          <span>フィンテックのイノベーションや規制実務など、シンガポールの世界的金融ハブとしてのポジションに影響を与える現在の金融課題を発見します。</span>
+        </li>
+        <li>
+          <strong>インタラクティブな金融教育の体験</strong>
+          <span>インタラクティブな展示やマルチメディア・インスタレーションに触れ、シンガポールの金融政策・経済的レジリエンス・金融ランドスケープの動向への洞察を得ます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p73">
+        <div class="program-icon">🎓</div>
+        <div class="program-body">
+          <h3 class="program-name">National University of Singapore（NUS）UCI訪問</h3>
+          <p class="program-name-en">National University of Singapore</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">NUSのUniversity Campus Infrastructure（UCI）訪問は、サステナブル・キャンパス計画と運営を探究する機会。UCIは、大学のサステナビリティ目標に沿ったエコフレンドリーで効率的な施設の構築に注力する大学インフラ部門です。学問の卓越性と学生のウェルビーイングを支える革新的インフラを実装する戦略、グリーン建築技術と省エネシステムを統合するアプローチを学び、IoTや自動化を活用したスマート・インフラ・マネジメントの最先端を体感できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>サステナブル・キャンパス設計の理解</strong>
+          <span>NUSで学問のエクセレンスと学生のウェルビーイングを支える、エコフレンドリーで省エネ型インフラの構築への UCI の革新的アプローチを学びます。</span>
+        </li>
+        <li>
+          <strong>スマート・インフラの探究</strong>
+          <span>UCIが IoT や自動化技術をどう活用してキャンパス施設をモニタリング・最適化し、運用効率とサステナビリティを高めているかを発見します。</span>
+        </li>
+        <li>
+          <strong>グリーン建築実務の活用</strong>
+          <span>大規模インフラ・プロジェクトにおけるサステナブル設計原則と効果的なリソース管理の意義を学び、長期的なレジリエンス・環境スチュワードシップ・サステナビリティ文化を育てる仕組みを理解します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p74">
+        <div class="program-icon">🌐</div>
+        <div class="program-body">
+          <h3 class="program-name">One-North（シンガポールのシリコンバレー）ガイドツアー</h3>
+          <p class="program-name-en">One-north</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 1.5 時間</span>
+          </div>
+          <p class="program-about">「シンガポールのシリコンバレー」と呼ばれるOne-Northは、イノベーション・創造性・コラボレーションを支える活気ある地区。スタートアップ・研究機関・グローバル企業が共存するエコシステムとして、技術進化と起業家ベンチャーを育てています。シンガポールがどうデジタル変革・起業・先進的ソリューションのハブへと進化したかをガイド付きウォーキング・ツアーで体感。Smart Nationビジョンを支える主要施策、産業・政府機関・学術機関の連携、地元起業家のインスパイアリングなストーリーを聞けます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>イノベーション・エコシステムの探究</strong>
+          <span>スタートアップ・研究機関・グローバル企業の協業を促進し、技術進化とイノベーションを牽引するOne-Northの設計を学びます。</span>
+        </li>
+        <li>
+          <strong>Smart Nationビジョンの支援</strong>
+          <span>産業・政府機関・学術機関を結びつけ、よりスマートな未来のための統合的なテクノロジー駆動ソリューションを生み出すOne-NorthのSmart Nationへの貢献を発見します。</span>
+        </li>
+        <li>
+          <strong>起業とデジタル変革の示唆</strong>
+          <span>地元起業家の歩みと、One-Northがコンセプトから市場までのデジタル変革を通じてどうスタートアップを支援しイノベーションを育てているかへの洞察を得ます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p75">
+        <div class="program-icon">🌺</div>
+        <div class="program-body">
+          <h3 class="program-name">プラナカン博物館</h3>
+          <p class="program-name-en">Peranakan Museum</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">プラナカン博物館は、中国系・マレー系などの影響が融合したユニークで活気あるプラナカン文化に焦点を当て、シンガポールの多文化遺産に没入できる場所。Civic Districtに位置するこの博物館は、希少な遺物、精緻なテキスタイル、歴史的家具を収蔵し、プラナカンのアイデンティティ・慣習・芸術性を紹介。インタラクティブな展示とマルチメディア・インスタレーションを通じて、プラナカン・コミュニティの日常生活・伝統・価値観を探究し、独特な文化遺産への洞察を得られます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>プラナカン遺産の探究</strong>
+          <span>シンガポールにおけるプラナカン・コミュニティの歴史的発展と、中国系・マレー系などのユニークな文化融合を理解します。</span>
+        </li>
+        <li>
+          <strong>プラナカンのアート・クラフトへの理解</strong>
+          <span>文化的・美的意義を強調する展示を通じて、プラナカン・テキスタイル・陶磁器・ビーズワークの精緻なクラフトマンシップを発見します。</span>
+        </li>
+        <li>
+          <strong>ハンズオン文化体験</strong>
+          <span>バティックやビーズワークなど、伝統的なプラナカンの慣習とクラフトについて実践的な洞察を得て、これらの芸術形式がシンガポールの広範な文化的ランドスケープにどう貢献しているかを学びます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p76">
+        <div class="program-icon">🏙</div>
+        <div class="program-body">
+          <h3 class="program-name">Singapore City Gallery（URA都市計画展示）</h3>
+          <p class="program-name-en">Singapore City Gallery @ URA</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 1.5 時間</span>
+          </div>
+          <p class="program-about">Urban Redevelopment Authority（URA）が運営するSingapore City Galleryは、シンガポールの都市ランドスケープの進化と未来計画戦略への没入型体験を提供。3階構成のギャラリーには印象的なスケールモデルやインタラクティブ展示、思考を刺激するインスタレーションがあります。1階で街の物理的変容を、2階で都市計画の複雑な課題と革新的解決策を、3階で未来の発展計画とVR技術での新しい都市開発の可能性を探究できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>シンガポールの都市進化の探究</strong>
+          <span>小さな町から世界都市へと変容した、シンガポールの綿密な都市計画と設計戦略を理解します。</span>
+        </li>
+        <li>
+          <strong>革新的な都市計画ソリューション</strong>
+          <span>土地不足・サステナビリティ・交通など、シンガポール独自の都市課題に取り組む革新的ソリューションを発見します。</span>
+        </li>
+        <li>
+          <strong>都市開発の未来</strong>
+          <span>シンガポールの未来の都市計画への洞察を得て、VR技術で新しい都市開発の可能性を探るインタラクティブな活動に参加します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p77">
+        <div class="program-icon">🇸🇬</div>
+        <div class="program-body">
+          <h3 class="program-name">Singapore Discovery Centre（建国の歴史展示）</h3>
+          <p class="program-name-en">Singapore Discovery Center - Permanent</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 1 時間</span>
+          </div>
+          <p class="program-about">マレー王国時代から活気あるメトロポリスへと進化したシンガポールの歴史を時系列で体感できるガイドツアー。シンガポールが激動の時代を乗り越え、課題を機会に変えてきた道のりを学び、国家を形作る不屈の「シンガポール・スピリット」に触れます。Singapore Story Guidesが、重要なマイルストーンと文化的変容を捉えた魅力的なナラティブを共有。マルチメディア展示、シミュレーター、歴史展示を通じて、小国がどう独立を維持し発展してきたかを理解できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>歴史的進化</strong>
+          <span>シンガポールの変容における重要なマイルストーンを探究し、主要な出来事が国家アイデンティティをどう形作ってきたかを理解します。</span>
+        </li>
+        <li>
+          <strong>文化的レジリエンス</strong>
+          <span>シンガポール人が歴史的課題をどう乗り越え、障害を機会に変え、強い国民精神を育ててきたかを検証します。</span>
+        </li>
+        <li>
+          <strong>インタラクティブな参加</strong>
+          <span>ディスカッションへの積極的な参加を促し、参加者が個人の物語や洞察を共有することで、シンガポールの多様な歴史と文化への集合的理解を豊かにし、ストーリーテリングの遺産保存への重要性を発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p78">
+        <div class="program-icon">🌃</div>
+        <div class="program-body">
+          <h3 class="program-name">シンガポール・ストリートフード&amp;ナイトツアー</h3>
+          <p class="program-name-en">Singapore Street Food &amp; Night Tour</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 3.5 時間</span>
+          </div>
+          <p class="program-about">空が暮れると、シンガポールはエンタメに満ちた輝くプレイグラウンドへと姿を変えます。この没入型3.5時間ガイドツアーで、シンガポールの活気あるナイトライフの中心部を巡ります。ローカルの多様な料理を反映したストリートフードのダイニング体験からスタート。Singapore Riverに沿った刺激的なナイトライフ・スポットを訪れ、夜の街の活気と独特のローカル文化を体感。世界遺産であるホーカーストリート Lau Pa Sat で、多彩な料理体験を満喫します。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>ローカル・ストリートフード体験</strong>
+          <span>本場のローカル屋台料理を堪能しながら、シンガポールの活気ある多文化遺産と伝統を反映した多様な食文化を発見します。</span>
+        </li>
+        <li>
+          <strong>ナイトライフの探訪</strong>
+          <span>人気スポットや独自の文化体験など、夜の街の活気あるナイトライフへの洞察を得ます。</span>
+        </li>
+        <li>
+          <strong>マリーナベイのパノラマビュー</strong>
+          <span>息をのむマリーナベイの景観を満喫し、美しいスカイラインとウォーターフロントがつくる夜の魅力を体感します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p79">
+        <div class="program-icon">💡</div>
+        <div class="program-body">
+          <h3 class="program-name">Smart Nation CityScape ガイドツアー</h3>
+          <p class="program-name-en">Smart Nation Guided Tour</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 4 時間</span>
+          </div>
+          <p class="program-about">URA Centreの「Smart Nation CityScape」を訪問し、Smart Nationへのシンガポールのビジョンをハンズオンで体感。データドリブンな都市計画と持続可能な開発アプローチが、テクノロジーで都市生活をどう高めているかを示すインタラクティブな展示です。スマート・ガバナンス、環境サステナビリティ、都市生活に焦点を当てた展示に触れ、IoT・AI・データ分析が都市インフラを最適化する実世界の応用を探究できます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>Smart Nation施策の理解</strong>
+          <span>シンガポールのSmart Nation施策が、IoT・AI・データ分析を活用して都市インフラと生活の質をどう向上させているかを学びます。</span>
+        </li>
+        <li>
+          <strong>サステナブル都市開発の探究</strong>
+          <span>効率的なエネルギー使用・廃棄物削減・環境モニタリングに焦点を当てた、シンガポールのサステナブルなリソース管理戦略を発見します。</span>
+        </li>
+        <li>
+          <strong>リアルタイム・データと公共安全</strong>
+          <span>政府・民間セクター・市民の協業を通じて、リアルタイム・データとインテリジェント・システムが公共安全・交通・環境モニタリングをどう強化しているかへの洞察を得ます。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+      <article class="program-card" id="p80">
+        <div class="program-icon">🤝</div>
+        <div class="program-body">
+          <h3 class="program-name">Tribe Tours: Enabling Village（包摂とエンパワーメント）</h3>
+          <p class="program-name-en">Tribe Tours</p>
+          <div class="program-tags">
+        <span class="tag tag-duration">所要時間 2 時間</span>
+          </div>
+          <p class="program-about">Tribe Toursによる「Tour to Enabling Village」は、シンガポールでの包摂とエンパワーメントの概念に没入できる2時間のウォーキング体験。障がいを持つガイドが、コミュニティメンバーのインスパイアリングな物語と多様な能力を紹介し、アクセシビリティ向上におけるユニバーサル・デザインの重要な役割を強調します。SG Enableのミッション、Tech Ableでのアシスティブ・テクノロジーへのハンズオン体験を通じて、多様性を称え機会の平等を促進する包摂的社会の創造を学べます。</p>
+          <p class="program-kpi-label">学べる3つのポイント</p>
+          <ul class="program-kpis">
+        <li>
+          <strong>包摂の理解</strong>
+          <span>障がいを持つ人々をエンパワーする上での、包摂の原則とユニバーサル・デザインの重要性を探究します。</span>
+        </li>
+        <li>
+          <strong>個人の視点</strong>
+          <span>コミュニティメンバーと交流し、彼らのユニークな経験と能力への洞察を得て、多様性への深い理解を育みます。</span>
+        </li>
+        <li>
+          <strong>アシスティブ・テクノロジーへの意識</strong>
+          <span>Tech Ableでの様々なアシスティブ・テクノロジーと、障がいを持つ人々の自立を高める重要な役割を学び、これらのツールが生活を変え、自立とコミュニティ統合をどう促進しているかを発見します。</span>
+        </li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+<!-- ========== FOOTER / CONTACT ========== -->
+<footer id="contact">
+  <div class="footer-inner">
+    <div class="footer-eyebrow">Get in touch</div>
+    <h3>シンガポールでの<br>ビジネス体験プログラムを始めましょう</h3>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <div class="label">Email</div>
+        <div class="value">Info@ubesg.com</div>
+      </div>
+      <div class="contact-item">
+        <div class="label">Phone</div>
+        <div class="value">+65 8686 1854</div>
+      </div>
+      <div class="contact-item">
+        <div class="label">Web</div>
+        <div class="value">www.ubesg.com</div>
+      </div>
+    </div>
+    <div class="copyright">
+      <div>© 2025 UBE Singapore · Programme details subject to change</div>
+      <div>本資料は UBE Services Deck 2025（英文オリジナル）を日本語化したものです</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
